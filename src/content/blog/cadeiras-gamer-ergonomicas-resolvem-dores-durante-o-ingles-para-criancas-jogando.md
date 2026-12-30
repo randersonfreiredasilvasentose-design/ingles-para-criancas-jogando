@@ -7,6 +7,7 @@ tags:
   - "cadeiras gamer"
   - "saúde infantil"
   - "postura correta"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 ## Introdução

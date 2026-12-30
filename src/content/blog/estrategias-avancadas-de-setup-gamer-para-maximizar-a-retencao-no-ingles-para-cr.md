@@ -7,6 +7,7 @@ tags:
   - "setup gamer"
   - "inglês para crianças"
   - "educação interativa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Estratégias avançadas para criar um setup gamer perfeito que maximiza a retenção e aprendizagem do inglês em crianças através de jogos

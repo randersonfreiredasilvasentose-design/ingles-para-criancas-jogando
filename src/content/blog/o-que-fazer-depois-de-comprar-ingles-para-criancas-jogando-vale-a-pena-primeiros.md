@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "jogos educativos ingles"
   - "ensino idiomas crianças"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Comprar um programa que ensina inglês para crianças através do jogo é uma escolha importante e que requer cuidado. Uma vez feita a compra, o próximo passo vital é fazer os primeiros ajustes corretamente para garantir que seu filho tenha sucesso na aprendizagem da língua inglesa de forma divertida e efetiva.

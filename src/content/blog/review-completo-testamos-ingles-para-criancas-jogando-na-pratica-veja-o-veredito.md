@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/23224835/pexels-photo-23224835.jpeg
 tags:
   - "ensino de idiomas para crianças"
   - "jogos educativos online"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Está procurando maneiras criativas e eficazes para ensinar inglês às crianças? Aprender um novo idioma é uma das habilidades mais valiosas que nossos pequenos podem adquirir. No entanto, manter a atenção deles durante as aulas pode ser desafiador — até mesmo frustrante em alguns momentos. Felizmente, existem alternativas divertidas e educacionais disponíveis no mercado que transformam o aprendizado da língua inglesa numa atividade prazerosa para os pequenos: jogos interativos de inglês.

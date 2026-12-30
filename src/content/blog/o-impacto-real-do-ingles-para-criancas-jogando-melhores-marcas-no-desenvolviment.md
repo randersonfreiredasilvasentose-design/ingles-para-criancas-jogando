@@ -7,6 +7,7 @@ tags:
   - "aprendizagem do idioma"
   - "educação infantil"
   - "desenvolvimento cognitivo"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês já é um grande desafio para muitos adultos, mas ensinar essa língua a crianças pode ser ainda mais complicado. É comum que os pais se sintam inseguros sobre como introduzir o idioma de forma eficaz e divertida sem sobrecarregar as crianças ou torná-lo um estresse adicional em suas rotinas diárias. Felizmente, existem jogos educativos voltados para a aprendizagem do inglês que podem ajudar nesse processo.

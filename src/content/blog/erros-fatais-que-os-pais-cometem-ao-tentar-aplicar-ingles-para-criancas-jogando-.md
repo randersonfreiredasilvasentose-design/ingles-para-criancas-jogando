@@ -7,6 +7,7 @@ tags:
   - "Ensino de Inglês"
   - "Educação Infantil"
   - "Metodologias de Aprendizagem"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aplicar o aprendizado do inglês para crianças em casa pode parecer uma tarefa desafiadora e até mesmo assustadora. Com a variedade de métodos disponíveis no mercado, é comum que os pais cometam alguns erros ao tentar tornar essa experiência positiva e enriquecedora. No entanto, não precisa ser um projeto complicado se você souber quais são esses equívocos e como evitá-los.

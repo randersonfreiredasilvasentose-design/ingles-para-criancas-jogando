@@ -8,6 +8,7 @@ tags:
   - "jogos educacionais"
   - "tablets educação"
   - "computadores portáteis"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Metade das crianças brasileiras entre 9 e 17 anos já usa jogos digitais regularmente. Por isso, escolher um equipamento adequado para impulsionar o aprendizado de inglês por meio desses recursos é uma decisão importante que pode influenciar diretamente no desempenho acadêmico e na motivação do seu filho.

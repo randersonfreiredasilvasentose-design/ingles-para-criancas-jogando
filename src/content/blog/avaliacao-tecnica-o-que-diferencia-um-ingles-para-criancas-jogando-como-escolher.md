@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "inglês para crianças"
   - "educação linguística"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Se você é pai ou mãe, provavelmente já se perguntou sobre a melhor maneira de ensinar seu filho inglês desde cedo. Aprender uma nova língua pode abrir portas para oportunidades futuras e enriquecer culturalmente os pequenos, mas com tantos programas disponíveis no mercado, como saber qual é o mais adequado? Esse artigo visa ajudar você a entender as diferenças entre um programa de inglês infantil comum e profissional. 

@@ -8,6 +8,7 @@ tags:
   - "inglês interativo"
   - "otimização áudio"
   - "jogos de educação"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 ### Introdução

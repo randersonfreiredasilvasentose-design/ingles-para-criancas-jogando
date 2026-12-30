@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "jogos educativos"
   - "idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Manter o interesse das crianças no estudo do idioma inglês é um desafio que preocupa muitos pais e educadores. Um recurso eficaz para superar essa dificuldade são os jogos de aprendizagem em língua inglesa, que combinam diversão com aquisição linguística.

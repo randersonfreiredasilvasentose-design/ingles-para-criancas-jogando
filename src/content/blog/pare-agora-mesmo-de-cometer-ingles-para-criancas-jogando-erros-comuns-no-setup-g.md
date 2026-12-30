@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/7047304/pexels-photo-7047304.jpeg?a
 tags:
   - "setup gamer educação infantil"
   - "aprender inglês com jogos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês é uma das habilidades mais buscadas pelos pais para seus filhos no mundo atual. No entanto, muitos acabam caindo em armadilhas quando decidem montar um setup gamer dedicado à aprendizagem da língua inglesa. Não apenas os erros comuns podem comprometer a eficácia do estudo, mas também prejudicar o interesse e motivação das crianças para aprender uma nova língua de forma divertida e envolvente.

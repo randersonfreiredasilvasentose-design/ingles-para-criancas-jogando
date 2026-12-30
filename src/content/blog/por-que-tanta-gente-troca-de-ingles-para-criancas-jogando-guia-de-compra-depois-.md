@@ -7,6 +7,7 @@ tags:
   - "inglês para criança"
   - "jogos educativos"
   - "programas de idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Por que tantos pais estão trocando seus programas de inglês para crianças por jogos após poucos meses?

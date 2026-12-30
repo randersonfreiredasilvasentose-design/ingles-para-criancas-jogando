@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?a
 tags:
   - "inglês para crianças"
   - "jogos educacionais em português"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês pode ser um desafio para as crianças, principalmente se elas não têm o hábito de ler ou estudar gramática. Porém, existem maneiras eficazes e divertidas de ensinar essa língua aos pequenos sem deixá-los entediados. Jogos educativos em inglês são uma ótima alternativa para introduzir a linguagem estrangeira na rotina dos filhos, tornando o aprendizado um processo prazeroso.

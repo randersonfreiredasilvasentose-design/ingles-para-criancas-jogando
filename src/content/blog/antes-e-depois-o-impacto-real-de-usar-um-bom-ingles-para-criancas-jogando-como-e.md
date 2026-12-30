@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "jogos educacionais"
   - "aprender idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [A melhoria da comunicação em inglês para crianças através do uso de jogos educativos é uma das maneiras mais eficazes e divertidas de aprender. Veja neste artigo detalhado como escolher o melhor jogo para seu filho.]

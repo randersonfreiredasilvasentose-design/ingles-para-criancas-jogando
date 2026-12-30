@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "métodos educacionais"
   - "aprender por meio dos erros"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Será que o inglês para crianças através do método "jogando erros" está prejudicando o aprendizado?

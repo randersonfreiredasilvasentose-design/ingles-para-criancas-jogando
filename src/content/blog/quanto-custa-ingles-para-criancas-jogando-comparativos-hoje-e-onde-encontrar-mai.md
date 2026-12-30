@@ -7,6 +7,7 @@ tags:
   - "ensino infantil"
   - "inglês para crianças"
   - "jogos educacionais"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês é uma das habilidades mais importantes que podemos oferecer a nossos filhos na atualidade globalizada, não apenas por serem úteis no futuro profissional mas também para facilitar o acesso ao entretenimento e conhecimentos internacionais. As crianças têm um talento natural para aprender línguas estrangeiras de maneira divertida e interativa, tornando a opção do ensino através dos jogos uma escolha inteligente.

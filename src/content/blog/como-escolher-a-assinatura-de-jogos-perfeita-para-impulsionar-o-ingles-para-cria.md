@@ -8,6 +8,7 @@ tags:
   - "educação em casa"
   - "idiomas"
   - "inglês para crianças"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Como escolher a assinatura de jogos perfeita para impulsionar o inglês para crianças jogando

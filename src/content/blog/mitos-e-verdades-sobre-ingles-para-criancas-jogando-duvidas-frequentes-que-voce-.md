@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "aprendizagem de idiomas"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Muitos pais estão sempre em busca das melhores maneiras de proporcionar uma educação sólida para seus filhos. Ensinar inglês a crianças tem se tornado cada vez mais importante no cenário educacional brasileiro. No entanto, muitas dúvidas e mitos pairam nesse assunto. Quando decidimos introduzir o idioma na rotina das nossas crianças, é essencial separar os factos da ficção para fazer escolhas informadas que beneficiem a aprendizagem deles.

@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "ensino de idiomas"
   - "cursos de inglês"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Está na hora de decidir entre um curso de inglês premium ou uma alternativa econômica? Se você é pai, mãe ou responsável por alguém que aprende a língua inglesa desde tenra idade, sabe como essa escolha pode ser desafiadora. As opções parecem infinitas e os preços variam muito, mas será que o custo extra de um curso premium realmente justifica seu valor? Este artigo vai ajudá-lo a entender quando vale a pena investir mais em inglês para crianças e quais são as alternativas econômicas que não deixarão a desejar.

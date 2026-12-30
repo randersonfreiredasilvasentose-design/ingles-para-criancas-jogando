@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos pedagógicos"
   - "aprendizagem interativa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ensinar inglês para crianças pode ser um desafio. Os pequenos não têm o mesmo interesse e paciência que os adultos em aprender novas línguas estruturadas e complexas como o inglês. Felizmente, há uma série de marcas especializadas nesse mercado que transformaram a experiência de aprendizado de idiomas numa aventura divertida para as crianças. Através do uso da tecnologia interativa, esses produtos têm conseguido tornar o processo de aprender um novo idioma mais fácil e menos cansativo.

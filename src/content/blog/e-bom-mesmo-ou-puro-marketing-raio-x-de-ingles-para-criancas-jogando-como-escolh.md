@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "aprender inglês"
   - "ensino infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Está pensando em ensinar seu filho ou sua filha inglês? Com tantos programas no mercado atualmente, pode ser difícil saber onde começar. É um desafio encontrar o equilíbrio perfeito entre eficácia, preço e diversão para garantir que a criança realmente aprenda a língua estrangeira de maneira adequada sem perder o interesse.

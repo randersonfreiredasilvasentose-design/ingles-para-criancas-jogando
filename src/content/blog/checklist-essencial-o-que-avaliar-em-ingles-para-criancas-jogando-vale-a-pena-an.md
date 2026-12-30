@@ -7,6 +7,7 @@ tags:
   - "aprendizagem em inglês para crianças"
   - "jogos educativos"
   - "programação linguística"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 ### Entendendo as Necessidades Educacionais de Seus Filhos

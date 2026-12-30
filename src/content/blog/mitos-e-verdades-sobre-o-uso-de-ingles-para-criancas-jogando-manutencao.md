@@ -7,6 +7,7 @@ tags:
   - "ensino infantil"
   - "aprendizagem do idioma ingles"
   - "jogos pedagogicos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Muitos pais e educadores têm dúvidas sobre o uso do inglês para crianças através de jogos de manutenção. É comum ouvir opiniões contraditórias a respeito desse método pedagógico que busca integrar o aprendizado da língua inglesa à rotina diária das crianças, muitas vezes por meio de atividades lúdicas e divertidas. Porém, é importante distinguir os mitos dos fatos nesse processo para entender como realmente pode ser benéfico ou não.

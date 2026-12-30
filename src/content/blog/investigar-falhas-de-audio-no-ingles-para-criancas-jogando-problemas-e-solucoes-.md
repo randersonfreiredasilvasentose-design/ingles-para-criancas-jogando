@@ -7,6 +7,7 @@ tags:
   - "investigar"
   - "falhas"
   - "audio"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Investigar falhas de áudio no inglês para crianças jogando problemas e soluções: um tutorial técnico

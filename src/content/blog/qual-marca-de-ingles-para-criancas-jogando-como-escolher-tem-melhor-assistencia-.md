@@ -7,6 +7,7 @@ tags:
   - "inglês"
   - "educação infantil"
   - "aprendizado através do jogo"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Ajude seus filhos a dominarem o inglês com os melhores programas educacionais do mercado. Descubra quais marcas oferecem recursos de aprendizagem práticos e divertidos para crianças.]

@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "aprendizagem idiomas crianças"
   - "programas ensino online"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Escolher um programa ou aplicativo para ensinar inglês às crianças pode ser uma tarefa complicada. Com tantas opções disponíveis no mercado, é fácil se sentir confuso e acabar cometendo erros que podem comprometer a eficácia da aprendizagem do seu filho. No entanto, com os conselhos certos e conhecimento sobre o que procurar em um bom programa de inglês para crianças, você pode evitar esses deslizes.

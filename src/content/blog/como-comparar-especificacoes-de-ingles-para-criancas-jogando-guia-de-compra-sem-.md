@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "inglês para crianças"
   - "aplicativos de educação"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Ajude sua criança a aprender inglês com eficiência e diversão ao comparar as melhores opções de aplicativos educacionais no mercado.]

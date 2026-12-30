@@ -8,6 +8,7 @@ tags:
   - "crianças"
   - "jogos educacionais"
   - "adultos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Será que o método de inglês para crianças jogando melhores marcas funciona para todas as idades?

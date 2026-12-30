@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "aprendizagem interativa"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Ajude sua criança a aprender inglês com eficiência e diversão através das atividades interativas. Este artigo detalha quando optar por um programa de ensino que combina jogos com o idioma.]

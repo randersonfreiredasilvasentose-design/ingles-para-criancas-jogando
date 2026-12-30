@@ -7,6 +7,7 @@ tags:
   - "ensino infantil"
   - "idiomas para crianças"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ensinar inglês para crianças através do jogo é uma das maneiras mais eficazes e divertidas de garantir que elas aprendam essa língua estrangeira. No entanto, a escolha do material certo pode ser um desafio, especialmente quando se trata de encontrar jogos educativos adequados às necessidades individuais da criança.

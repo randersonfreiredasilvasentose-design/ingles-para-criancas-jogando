@@ -7,6 +7,7 @@ tags:
   - "educação infantil"
   - "idiomas para crianças"
   - "jogos pedagógicos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Ajude sua criança a aprender inglês de forma divertida e eficaz com os melhores jogos do mercado. Descubra nossas recomendações detalhadas para escolher o jogo perfeito que combine entretenimento e educação.]

@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "jogos educativos"
   - "aprendizagem interativa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 O que Fazer Depois de Comprar Inglês para Crianças Jogando Como Escolher: Primeiros Ajustes

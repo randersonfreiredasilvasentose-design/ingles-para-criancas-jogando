@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/33769336/pexels-photo-33769336.jpeg
 tags:
   - "aprendizagem infantil"
   - "inglês儿童，学习英语应用程序，家长指南，常见问题解答]请将上述内容中的最后一行标签部分翻译成中文。"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 A decisão de comprar um programa ou aplicativo para ensinar inglês às crianças é uma tarefa que exige cuidado e pesquisa. No entanto, após ter feito essa escolha importante, pode surgir a dúvida sobre como ajustar o produto adquirido ao ambiente familiar, garantindo assim que ele seja eficaz na aprendizagem da língua inglesa para os pequenos.

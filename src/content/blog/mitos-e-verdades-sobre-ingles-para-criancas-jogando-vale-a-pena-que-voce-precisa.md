@@ -7,6 +7,7 @@ tags:
   - "Inglês para crianças"
   - "jogos educativos"
   - "aprender idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Aprendendo inglês com jogos para crianças vale realmente a pena? Descubra os mitos e verdades sobre este método educacional eficaz.]

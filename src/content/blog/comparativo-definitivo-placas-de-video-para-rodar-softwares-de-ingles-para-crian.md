@@ -7,6 +7,7 @@ tags:
   - "Placas de vídeo para jogos educativos"
   - "AMD Radeon RX 550"
   - "NVIDIA GeForce RTX 2060 Super"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 ### Introdução

@@ -7,6 +7,7 @@ tags:
   - "aprendizagem do inglês"
   - "curso de inglês para crianças"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Avaliando Inglês para Crianças: Como Escolher o Método Ideal

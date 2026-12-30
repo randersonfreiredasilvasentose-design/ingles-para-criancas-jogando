@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos educativos crianças"
   - "aprender idiomas criança"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês para crianças pode parecer um desafio gigantesco quando pensamos nos erros comuns que elas cometem durante o processo. No entanto, existem estratégias avançadas e jogos educativos que podem tornar essa tarefa não apenas mais fácil, mas também divertida. Neste artigo, vamos explorar maneiras eficazes de ensinar inglês para crianças em casa, focando especificamente nos erros comuns a evitar.

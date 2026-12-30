@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "jogos educativos"
   - "ensino de idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Erros Comuns que Reduzem a Eficiência da Aprendizagem do Inglês para Crianças através de Jogos Comparativos

@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos educativos"
   - "aplicativo de idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ajudar as crianças a desenvolverem um domínio fluente do inglês pode ser uma tarefa desafiadora e muitas vezes estressante para os pais. No entanto, com o advento dos jogos educacionais online, essa missão tornou-se mais acessível e divertida ao mesmo tempo. Hoje em dia, existem inúmeras opções de jogos que se destinam a ensinar inglês às crianças, mas nem todos são criados igualmente.

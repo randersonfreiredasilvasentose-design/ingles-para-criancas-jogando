@@ -7,6 +7,7 @@ tags:
   - "aprender inglês"
   - "jogos educativos crianças"
   - "educação em casa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Desafio de 7 dias aplicando inglês para crianças jogando melhores marcas em casa

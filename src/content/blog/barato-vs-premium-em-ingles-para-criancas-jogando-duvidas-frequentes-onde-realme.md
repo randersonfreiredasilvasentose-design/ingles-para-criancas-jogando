@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/3874422/pexels-photo-3874422.jpeg?a
 tags:
   - "cursos online para crianças"
   - "aprendizado do idioma inglês"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Está na hora de decidir se o curso de inglês online que você escolheu é realmente o melhor custo-benefício para seus filhos? Muitos pais ficam em dúvida entre os cursos baratos e aqueles premium, que costumam ser bem caros. Afinal, a diferença no aprendizado vale a pena ou pode haver um bom curso mais acessível?

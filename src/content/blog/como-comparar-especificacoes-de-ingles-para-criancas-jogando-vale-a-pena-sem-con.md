@@ -7,6 +7,7 @@ tags:
   - "jogo educativo"
   - "aprendizagem do idioma"
   - "atividades para crianças"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender um novo idioma é uma das habilidades mais valiosas que podemos desenvolver, especialmente quando se trata do inglês. No entanto, a tarefa pode ser desafiadora e muitas vezes cansativa para crianças. Felizmente, existem alternativas divertidas e eficazes para tornar o processo de aprendizado mais interessante: os jogos educativos em inglês voltados para crianças.

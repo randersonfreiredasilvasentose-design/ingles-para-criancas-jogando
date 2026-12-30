@@ -7,6 +7,7 @@ tags:
   - "aprendizado idiomas crianças"
   - "jogos educativos"
   - "periféricos para estudo inglês"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Investir em periféricos caros melhora os resultados do inglês para crianças jogando? A verdade revelada

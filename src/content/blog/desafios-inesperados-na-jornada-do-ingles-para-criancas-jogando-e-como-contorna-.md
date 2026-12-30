@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "educação em casa"
   - "idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ajude sua criança a dominar o inglês com jogos educativos divertidos e eficazes. Aprender uma nova língua pode ser um desafio para qualquer pessoa adulta ou criança, mas não precisa ser insuportável quando se usa ferramentas adequadas como os jogos interativos de aprendizagem em inglês.

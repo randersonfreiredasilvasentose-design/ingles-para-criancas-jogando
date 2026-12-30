@@ -7,6 +7,7 @@ tags:
   - "aprender ingles"
   - "jogos educativos"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Todos nós queremos que nossas crianças tenham um futuro brilhante, repleto de oportunidades que vão além das barreiras geográficas e culturais. E uma das chaves para esse sucesso é o domínio da língua inglesa desde cedo. No entanto, fazer com que as crianças mantenham seu interesse pelo inglês não é tarefa fácil — especialmente quando elas já estão ocupadas aprendendo várias outras coisas.

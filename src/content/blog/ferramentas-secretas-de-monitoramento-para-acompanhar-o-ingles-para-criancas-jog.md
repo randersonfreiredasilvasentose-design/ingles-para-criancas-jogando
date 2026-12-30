@@ -7,6 +7,7 @@ tags:
   - "ferramentas"
   - "secretas"
   - "monitoramento"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Monitorar o progresso do aprendizado da língua inglesa em crianças é uma tarefa delicada. Por um lado, queremos incentivar a autonomia e o amor pelas atividades de estudo; por outro, precisamos garantir que elas estejam progredindo conforme esperado. Felizmente, existem ferramentas avançadas disponíveis no mercado para ajudar os pais e educadores nessa missão crucial.

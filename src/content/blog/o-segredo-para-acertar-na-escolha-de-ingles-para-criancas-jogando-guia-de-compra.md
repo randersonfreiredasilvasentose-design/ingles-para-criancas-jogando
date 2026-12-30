@@ -7,6 +7,7 @@ tags:
   - "aprender ingles com jogos"
   - "programas de ensino de inglês infantil"
   - "comprar curso online de idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Meta descrição persuasiva de 140 a 160 caracteres:

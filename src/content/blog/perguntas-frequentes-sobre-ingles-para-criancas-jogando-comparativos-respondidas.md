@@ -7,6 +7,7 @@ tags:
   - "aprendizagem ativa"
   - "inglês infantil"
   - "ensino comparativo"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Como pai ou mãe que deseja proporcionar aos filhos uma vantagem no futuro globalizado e competitivo do século XXI, é comum se questionar sobre as melhores maneiras de introduzir o idioma inglês para crianças. Entre os métodos disponíveis, ensinar através da aprendizagem ativa por meio dos jogos educativos em inglês parece ser uma abordagem promissora e divertida que pode capturar a atenção das crianças desde cedo.

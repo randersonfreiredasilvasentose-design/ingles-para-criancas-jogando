@@ -7,6 +7,7 @@ tags:
   - "ensino de ingles"
   - "crianças aprendendo ingles"
   - "programas eficazes"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Meta descrição persuasiva: Descubra quais são os componentes essenciais para um programa de inglês eficaz voltado às crianças. Saiba como evitar erros comuns e escolher a melhor opção sem gastar muito.

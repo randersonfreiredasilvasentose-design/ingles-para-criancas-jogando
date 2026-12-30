@@ -7,6 +7,7 @@ tags:
   - "aprender ingles crianças brasileiras"
   - "plataformas ensino online idiomas"
   - "duolingo lingoda english central"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Desbloqueando taxas de atualização altas para inglês para crianças jogando problemas e soluções sem lag

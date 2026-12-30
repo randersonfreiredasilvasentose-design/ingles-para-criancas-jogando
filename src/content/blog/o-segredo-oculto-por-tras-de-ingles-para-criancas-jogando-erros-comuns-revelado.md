@@ -7,6 +7,7 @@ tags:
   - "aprendizagem infantil"
   - "idiomas estrangeiros"
   - "educação em casa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês na infância é uma tarefa que requer paciência e dedicação. Porém, muitos pais cometem erros ao tentar ensinar a língua inglesa para os filhos, frustrando tanto eles quanto as crianças. Neste artigo, desvendaremos o segredo por trás de um aprendizado eficaz do inglês infantil e revelaremos quais são esses equívocos que podem ser evitados.

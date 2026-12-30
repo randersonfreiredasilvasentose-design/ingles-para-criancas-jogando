@@ -8,6 +8,7 @@ tags:
   - "ensino de idiomas infantil"
   - "aprendizado eficaz"
   - "escolha inteligente"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Escolher o melhor programa de inglês para crianças não é uma tarefa simples. Afinal, você quer garantir que seu filho tenha a melhor experiência possível e aprenda com eficiência essa língua cada vez mais importante no mundo globalizado atual. Mas como fazer isso sem estourar o orçamento? Este guia completo fornece todas as dicas necessárias para tomar uma decisão bem fundamentada, comparando opções econômicas e premium.

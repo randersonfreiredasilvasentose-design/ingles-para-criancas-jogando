@@ -7,6 +7,7 @@ tags:
   - "aprendizado infantil"
   - "rotina diária"
   - "idiomas crianças"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês em uma idade precoce pode ser um verdadeiro divisor de águas na vida das crianças. No entanto, tornar a aprendizagem divertida e eficaz nem sempre é fácil para os pais ou professores. Como manter o interesse da criança no idioma sem sobrecarregar seu dia-a-dia? Esta checklist visa ajudá-lo a criar uma rotina de inglês mantendo o equilíbrio entre diversão, aprendizado e descanso.

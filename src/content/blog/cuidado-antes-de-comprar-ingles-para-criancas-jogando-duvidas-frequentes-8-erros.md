@@ -7,6 +7,7 @@ tags:
   - "Inglês para crianças"
   - "aprender inglês online"
   - "programas educacionais"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Crianças aprendem línguas estrangeiras com facilidade. No entanto, escolher o melhor programa de inglês para crianças pode ser um desafio. Com tantos produtos no mercado e promessas que parecem boas demais para ser verdade, é fácil cair em armadilhas ou deixar uma boa oportunidade passar despercebida.

@@ -7,6 +7,7 @@ tags:
   - "aprendizagem de idiomas"
   - "inglês infantil"
   - "educação bilíngue"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ensinar inglês para crianças é uma tarefa delicada e desafiadora. Os erros cometidos durante o aprendizado inicial podem causar sérias dificuldades no futuro se não forem corrigidos a tempo. No entanto, muitos pais acabam caindo em armadilhas comuns que prejudicam significativamente essa jornada educacional. Neste artigo, vamos explorar os erros mais crassos cometidos ao introduzir o inglês para crianças e como evitá-los.

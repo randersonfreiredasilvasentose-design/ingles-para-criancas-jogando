@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/29202645/pexels-photo-29202645.jpeg
 tags:
   - "jogos educativos para crianças"
   - "ensino de idiomas através do brinquedo"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Pequenos detalhes em inglês para crianças jogando que fazem toda a diferença no uso

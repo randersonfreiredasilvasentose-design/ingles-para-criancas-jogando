@@ -7,6 +7,7 @@ tags:
   - "aprendizado de idiomas"
   - "ensino infantil"
   - "jogos educativos digitais"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês é uma das habilidades mais valorizadas no mundo atual. Seja para viagens internacionais, conexões globais de negócios ou simplesmente expandir o horizonte cultural e acadêmico dos seus filhos, a fluência em inglês pode ser um divisor de águas na vida de uma criança. No entanto, as opções disponíveis no mercado para ensinar inglês às crianças são tantas que fica difícil escolher qual caminho seguir.

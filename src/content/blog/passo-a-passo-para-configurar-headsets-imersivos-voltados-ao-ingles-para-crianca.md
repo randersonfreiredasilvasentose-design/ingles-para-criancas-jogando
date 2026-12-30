@@ -8,6 +8,7 @@ tags:
   - "aprendizado de idiomas"
   - "crianças jogando"
   - "estudo em casa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Configurar um headset imersivo para o seu filho que está aprendendo inglês pode parecer uma tarefa intimidante. No entanto, com as informações certas e dicas práticas, você poderá criar uma experiência de estudo envolvente e eficaz.

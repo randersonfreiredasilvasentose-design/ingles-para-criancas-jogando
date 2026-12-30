@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos educativos"
   - "aprender com brincadeira"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Desejando que seu filho se divirta e aprenda inglês ao mesmo tempo? Descubra as melhores maneiras de aproveitar o potencial do idioma em jogos educativos.]

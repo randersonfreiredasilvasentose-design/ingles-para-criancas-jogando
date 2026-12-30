@@ -8,6 +8,7 @@ tags:
   - "PCs"
   - "ensino inglês crianças"
   - "jogos educacionais"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ajude sua criança a aprender inglês de maneira divertida e eficaz com jogos educativos. Mas qual é o melhor caminho para você? Console portátil ou PC? Este artigo vai te ajudar a tomar uma decisão informada.

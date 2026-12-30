@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos educativos"
   - "aprender idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Ajude seu filho a aprender inglês com eficiência e diversão. Este guia detalhado oferece um checklist para escolher o melhor jogo educativo em inglês.]

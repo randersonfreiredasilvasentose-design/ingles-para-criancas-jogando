@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "jogos educativos"
   - "aprendizagem ativa"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Metodologias eficazes para o ensino do inglês às crianças têm se tornado uma prioridade crescente entre pais e educadores. A escolha de um programa adequado é crucial para garantir que as habilidades linguísticas das crianças sejam fortalecidas desde cedo, proporcionando a elas vantagens significativas no futuro.

@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "jogos de aprendizagem em inglês"
   - "desenvolvimento linguístico"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [Aprenda inglês com seus filhos e ajude-os a se desenvolverem linguisticamente de forma divertida e eficaz. Este guia detalhado oferece dicas valiosas para pais iniciantes sobre como escolher os melhores jogos em inglês para crianças, sem cair nas pegadinhas do mercado.]

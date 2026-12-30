@@ -6,6 +6,7 @@ heroImage: "https://images.pexels.com/photos/10643464/pexels-photo-10643464.jpeg
 tags:
   - "monitor educacional"
   - "jogos de inglês para crianças"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Será que seu monitor suporta as demandas gráficas do inglês para crianças jogando problemas e soluções?

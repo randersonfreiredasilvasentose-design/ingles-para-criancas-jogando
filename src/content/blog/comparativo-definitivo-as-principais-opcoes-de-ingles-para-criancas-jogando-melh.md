@@ -7,6 +7,7 @@ tags:
   - "aprender ingles crianças"
   - "jogos educativos para criança"
   - "cursos online idiomas infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês é uma das habilidades mais valiosas que as crianças podem adquirir no século XXI. A língua inglesa se tornou o idioma dominante em muitos campos da ciência, tecnologia e negócios globais. Por isso, cada vez mais pais buscam programas de ensino eficazes para seus filhos desde tenra idade. No entanto, a escolha entre as várias opções disponíveis pode ser um desafio.

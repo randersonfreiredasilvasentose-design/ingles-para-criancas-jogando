@@ -9,6 +9,7 @@ tags:
   - "aprendizagem interativa"
   - "problemas técnicos"
   - "soluções eficazes"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 [AJUDANDO SUAS CRIANÇAS A VENCER OS DESAFIOS DE SEU PROCESSADOR QUANDO JOGAM E APRENDEM INGLÊS INTERATIVAMENTE]

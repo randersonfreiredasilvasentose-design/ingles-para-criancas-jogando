@@ -7,6 +7,7 @@ tags:
   - "inglês para crianças"
   - "gamificação na educação"
   - "aprendizado lúdico"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Será que o inglês para crianças jogando funciona para perfis hiperativos? Descubra aqui

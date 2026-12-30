@@ -7,6 +7,7 @@ tags:
   - "como"
   - "identificar"
   - "fraudes"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Identificando Fraudes e Golpes no Mercado de Inglês para Crianças

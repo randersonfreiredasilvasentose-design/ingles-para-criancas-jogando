@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "jogos educativos crianças"
   - "aprendizado idiomas"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Após comprar um programa de inglês para crianças através do método lúdico e interativo dos jogos educativos, é comum sentir-se entusiasmado e curioso sobre como começar a utilizar essa ferramenta. No entanto, muitas vezes não sabemos exatamente por onde começar ou quais são os primeiros passos para maximizar o potencial do programa em benefício da aprendizagem de seu filho.

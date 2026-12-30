@@ -7,6 +7,7 @@ tags:
   - "aprendizado de inglês"
   - "educação infantil"
   - "jogos educativos"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Crianças aprendendo inglês através do jogo é uma tendência que ganha cada vez mais espaço no mundo educacional. Se você está buscando a melhor opção para seu filho aprender o idioma de forma divertida e eficaz, este artigo foi feito especialmente para você.

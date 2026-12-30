@@ -7,6 +7,7 @@ tags:
   - "ensino de inglês para crianças"
   - "aprendizado por jogos"
   - "educação infantil"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Por que tanta gente troca de inglês para crianças jogando? Depois de poucos meses

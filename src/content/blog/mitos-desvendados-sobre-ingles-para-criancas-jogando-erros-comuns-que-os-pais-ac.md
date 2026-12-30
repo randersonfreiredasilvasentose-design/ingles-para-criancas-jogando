@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "educação bilíngue"
   - "métodos de ensino"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Melhorar as habilidades linguísticas dos filhos em inglês é uma das preocupações mais frequentes entre os pais. Muitos deles buscam soluções que garantam o aprendizado eficaz e divertido para a criança sem cair nos mitos comuns relacionados à educação bilíngue. Neste artigo, vamos desvendar alguns desses mitos e apontar erros frequentemente cometidos pelos pais ao escolherem métodos de ensino.

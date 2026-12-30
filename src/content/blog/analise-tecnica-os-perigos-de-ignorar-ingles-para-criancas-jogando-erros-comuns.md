@@ -7,6 +7,7 @@ tags:
   - "ensino infantil"
   - "aprendizado de idiomas"
   - "imersão linguística"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Ensinar inglês para crianças é um dos caminhos mais promissores para garantir que elas tenham acesso a oportunidades globais no futuro. No entanto, muitos pais e educadores cometem erros comuns ao escolher os métodos corretos de ensino, o que pode comprometer significativamente as habilidades linguísticas dos pequenos antes mesmo do tempo ser aproveitado da melhor forma possível.

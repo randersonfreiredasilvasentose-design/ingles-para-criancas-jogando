@@ -8,6 +8,7 @@ tags:
   - "jogos educativos"
   - "Duolingo para crianças"
   - "Lingokids Premium"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês é essencial nos dias atuais e o melhor momento para iniciar essa jornada é na infância. No entanto, cercar-se de mitos pode levar a escolhas equivocadas quando se trata de selecionar os melhores jogos educativos em língua inglesa para crianças. Neste artigo, desvendaremos alguns dos principais mitos sobre o inglês infantil e apresentaremos algumas das marcas mais recomendáveis no mercado.

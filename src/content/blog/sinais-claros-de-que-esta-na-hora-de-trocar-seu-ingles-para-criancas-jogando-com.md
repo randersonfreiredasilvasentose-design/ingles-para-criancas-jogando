@@ -7,6 +7,7 @@ tags:
   - "inglês infantil"
   - "aprender idiomas crianças"
   - "métodos ensino ingles"
+affiliateLink: "https://go.hotmart.com/V109299997W?src=app"
 ---
 
 Aprender inglês desde cedo pode abrir portas para oportunidades educacionais e profissionais no futuro. No entanto, manter a motivação dos pequenos é um desafio constante. Se você já percebeu que o método de ensino atual está perdendo força ou não está sendo eficaz como gostaria, pode ser hora de mudar os planos educacionais para seu filho.
