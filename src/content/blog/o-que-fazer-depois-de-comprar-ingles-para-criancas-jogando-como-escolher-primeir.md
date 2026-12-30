@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Inglês para crianças jogando como escolher: Primeiros Ajustes"
 description: "Descubra como otimizar o aprendizado do inglês através dos jogos para crianças. Neste artigo, você encontrará dicas valiosas sobre os primeiros ajustes e as melhores escolhas após a compra."
 pubDate: "2026-12-30"
-heroImage: "/images/o-que-fazer-depois-de-comprar-ingles-para-criancas-jogando-como-escolher-primeir.jpg"
+heroImage: "https://images.pexels.com/photos/31212348/pexels-photo-31212348.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

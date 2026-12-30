@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Inglês para crianças jogando como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Inglês para crianças jogando como escolher que Você Precisa Saber"
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-e-verdades-sobre-ingles-para-criancas-jogando-como-escolher-que-voce-preci.jpg"
+heroImage: "https://images.pexels.com/photos/30945715/pexels-photo-30945715.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "idiomas"

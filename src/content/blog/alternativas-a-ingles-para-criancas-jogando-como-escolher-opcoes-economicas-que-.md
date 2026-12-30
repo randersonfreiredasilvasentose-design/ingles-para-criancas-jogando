@@ -2,7 +2,7 @@
 title: "Alternativas a Inglês para crianças jogando como escolher: Opções Econômicas Que Surpreendem"
 description: "Descubra as melhores alternativas econômicas ao inglês tradicional para crianças através de jogos educativos. Comparamos opções e oferecemos dicas valiosas sobre como escolher o melhor."
 pubDate: "2026-12-30"
-heroImage: "/images/alternativas-a-ingles-para-criancas-jogando-como-escolher-opcoes-economicas-que-.jpg"
+heroImage: "https://images.pexels.com/photos/18512924/pexels-photo-18512924.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos para crianças"

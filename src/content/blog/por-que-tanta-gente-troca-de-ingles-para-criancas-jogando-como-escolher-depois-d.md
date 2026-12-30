@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Inglês para crianças jogando como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Inglês para crianças jogando como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-tanta-gente-troca-de-ingles-para-criancas-jogando-como-escolher-depois-d.jpg"
+heroImage: "https://images.pexels.com/photos/6623789/pexels-photo-6623789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "aprendizado por jogos"

@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Inglês para crianças jogando como escolher Sem Abrir Mão da Qualidade"
 description: "Descubra como economizar na compra de produtos e serviços para ensinar inglês às crianças sem abrir mão da qualidade. Neste artigo, você encontrará dicas essenciais e uma tabela comparativa que lhe ajudarão a tomar decisões informadas."
 pubDate: "2026-12-30"
-heroImage: "/images/como-economizar-na-compra-de-ingles-para-criancas-jogando-como-escolher-sem-abri.jpg"
+heroImage: "https://images.pexels.com/photos/3985095/pexels-photo-3985095.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensinar ingles crianças"
   - "economizar na compra de produtos educacionais"

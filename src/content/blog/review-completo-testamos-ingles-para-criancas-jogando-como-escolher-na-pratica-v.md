@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Inglês para crianças jogando como escolher na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Inglês para crianças jogando como escolher na Prática — Veja o Veredito"
 pubDate: "2026-12-30"
-heroImage: "/images/review-completo-testamos-ingles-para-criancas-jogando-como-escolher-na-pratica-v.jpg"
+heroImage: "https://images.pexels.com/photos/8087870/pexels-photo-8087870.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "review"
   - "completo"

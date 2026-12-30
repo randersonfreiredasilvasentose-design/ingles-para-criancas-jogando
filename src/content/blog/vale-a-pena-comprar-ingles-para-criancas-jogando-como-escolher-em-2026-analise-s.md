@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Inglês para crianças jogando como escolher em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Inglês para crianças jogando como escolher em 2026? Análise Sincera"
 pubDate: "2026-12-30"
-heroImage: "/images/vale-a-pena-comprar-ingles-para-criancas-jogando-como-escolher-em-2026-analise-s.jpg"
+heroImage: "https://images.pexels.com/photos/7296367/pexels-photo-7296367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "inglês crianças"

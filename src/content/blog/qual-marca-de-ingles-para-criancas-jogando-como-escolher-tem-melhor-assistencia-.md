@@ -2,7 +2,7 @@
 title: "Qual Marca de Inglês para crianças jogando como escolher Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Inglês para crianças jogando como escolher Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-30"
-heroImage: "/images/qual-marca-de-ingles-para-criancas-jogando-como-escolher-tem-melhor-assistencia-.jpg"
+heroImage: "https://images.pexels.com/photos/11295737/pexels-photo-11295737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês"
   - "educação infantil"

@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Inglês para crianças jogando como escolher Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Inglês para crianças jogando como escolher Antes de Fechar Pedido"
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-ingles-para-criancas-jogando-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/8850713/pexels-photo-8850713.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "aprender inglês"

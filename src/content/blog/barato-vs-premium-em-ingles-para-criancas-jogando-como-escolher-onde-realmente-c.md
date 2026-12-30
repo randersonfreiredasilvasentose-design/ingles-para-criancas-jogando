@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Inglês para crianças jogando como escolher: Onde Realmente Compensa Investir?"
 description: "Descubra quando vale a pena investir em cursos caros ou optar por opções mais baratas de inglês para crianças. Escolha o caminho certo com nossas dicas!"
 pubDate: "2026-12-30"
-heroImage: "/images/barato-vs-premium-em-ingles-para-criancas-jogando-como-escolher-onde-realmente-c.jpg"
+heroImage: "https://images.pexels.com/photos/6801651/pexels-photo-6801651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino de idiomas"

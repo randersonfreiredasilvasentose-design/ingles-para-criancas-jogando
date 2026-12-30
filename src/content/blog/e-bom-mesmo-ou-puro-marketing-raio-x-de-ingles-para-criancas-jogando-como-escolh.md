@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Inglês para crianças jogando como escolher"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Inglês para crianças jogando como escolher"
 pubDate: "2026-12-30"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-ingles-para-criancas-jogando-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/27738382/pexels-photo-27738382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aprender inglês"

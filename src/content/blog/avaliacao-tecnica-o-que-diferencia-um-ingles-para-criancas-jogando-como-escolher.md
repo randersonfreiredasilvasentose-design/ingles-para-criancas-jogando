@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Inglês para crianças jogando como escolher Comum de um Profissional"
 description: "Descubra as diferenças cruciais entre um inglês para crianças comum e profissional. Saiba como escolher o melhor programa de aprendizagem de idiomas."
 pubDate: "2026-12-30"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-ingles-para-criancas-jogando-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/38365796/pexels-photo-38365796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "inglês para crianças"
