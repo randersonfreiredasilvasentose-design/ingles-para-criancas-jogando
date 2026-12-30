@@ -2,7 +2,7 @@
 title: "Como transformar inglês para crianças jogando erros comuns em uma vantagem competitiva."
 description: "Como transformar inglês para crianças jogando erros comuns em uma vantagem competitiva."
 pubDate: "2026-12-30"
-heroImage: "/images/como-transformar-ingles-para-criancas-jogando-erros-comuns-em-uma-vantagem-compe.jpg"
+heroImage: "https://images.pexels.com/photos/8087863/pexels-photo-8087863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aprendizagem interativa"

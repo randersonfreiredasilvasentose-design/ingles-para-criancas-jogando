@@ -2,7 +2,7 @@
 title: "Descubra como corrigir inglês para crianças jogando erros comuns de forma definitiva."
 description: "Descubra como corrigir inglês para crianças jogando erros comuns de forma definitiva."
 pubDate: "2026-12-30"
-heroImage: "/images/descubra-como-corrigir-ingles-para-criancas-jogando-erros-comuns-de-forma-defini.jpg"
+heroImage: "https://images.pexels.com/photos/19902304/pexels-photo-19902304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "correção de erros gramaticais"

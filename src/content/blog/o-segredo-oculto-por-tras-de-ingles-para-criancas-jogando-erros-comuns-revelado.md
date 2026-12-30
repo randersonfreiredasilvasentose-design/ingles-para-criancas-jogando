@@ -2,7 +2,7 @@
 title: "O segredo oculto por trás de inglês para crianças jogando erros comuns revelado."
 description: "O segredo oculto por trás de inglês para crianças jogando erros comuns revelado."
 pubDate: "2026-12-30"
-heroImage: "/images/o-segredo-oculto-por-tras-de-ingles-para-criancas-jogando-erros-comuns-revelado.jpg"
+heroImage: "https://images.pexels.com/photos/8087860/pexels-photo-8087860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "idiomas estrangeiros"

@@ -2,7 +2,7 @@
 title: "Análise técnica: os perigos de ignorar inglês para crianças jogando erros comuns."
 description: "Análise técnica: os perigos de ignorar inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/analise-tecnica-os-perigos-de-ignorar-ingles-para-criancas-jogando-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/30423030/pexels-photo-30423030.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "aprendizado de idiomas"

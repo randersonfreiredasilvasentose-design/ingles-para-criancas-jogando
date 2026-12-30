@@ -2,7 +2,7 @@
 title: "Inglês para crianças jogando erros comuns: por que seu filho não evolui nos games?"
 description: "Inglês para crianças jogando erros comuns: por que seu filho não evolui nos games?"
 pubDate: "2026-12-30"
-heroImage: "/images/ingles-para-criancas-jogando-erros-comuns-por-que-seu-filho-nao-evolui-nos-games.jpg"
+heroImage: "https://images.pexels.com/photos/36712812/pexels-photo-36712812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "educação por meio de games"

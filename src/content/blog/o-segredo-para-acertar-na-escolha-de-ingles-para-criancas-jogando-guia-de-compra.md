@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Inglês para crianças jogando guia de compra Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Inglês para crianças jogando guia de compra Sem Depender de Vendedor"
 pubDate: "2026-12-30"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-ingles-para-criancas-jogando-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/3985095/pexels-photo-3985095.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender ingles com jogos"
   - "programas de ensino de inglês infantil"

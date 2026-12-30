@@ -2,7 +2,7 @@
 title: "Pare agora mesmo de cometer inglês para crianças jogando erros comuns no setup gamer."
 description: "Pare agora mesmo de cometer inglês para crianças jogando erros comuns no setup gamer."
 pubDate: "2026-12-30"
-heroImage: "/images/pare-agora-mesmo-de-cometer-ingles-para-criancas-jogando-erros-comuns-no-setup-g.jpg"
+heroImage: "https://images.pexels.com/photos/7047304/pexels-photo-7047304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "setup gamer educação infantil"
   - "aprender inglês com jogos"

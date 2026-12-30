@@ -2,7 +2,7 @@
 title: "Comparativo: métodos tradicionais versus a realidade de inglês para crianças jogando erros comuns."
 description: "Comparativo: métodos tradicionais versus a realidade de inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-metodos-tradicionais-versus-a-realidade-de-ingles-para-criancas-joga.jpg"
+heroImage: "https://images.pexels.com/photos/9643181/pexels-photo-9643181.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "métodos de aprendizagem eficazes"

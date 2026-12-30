@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Inglês para crianças jogando guia de compra Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Inglês para crianças jogando guia de compra Antes de Fechar Pedido"
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-ingles-para-criancas-jogando-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/4488148/pexels-photo-4488148.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos"

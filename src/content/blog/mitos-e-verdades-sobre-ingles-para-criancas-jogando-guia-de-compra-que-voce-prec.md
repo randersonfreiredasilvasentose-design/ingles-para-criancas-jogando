@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Inglês para crianças jogando guia de compra que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Inglês para crianças jogando guia de compra que Você Precisa Saber"
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-e-verdades-sobre-ingles-para-criancas-jogando-guia-de-compra-que-voce-prec.jpg"
+heroImage: "https://images.pexels.com/photos/27738382/pexels-photo-27738382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Inglês para crianças"
   - "jogos educativos em inglês"

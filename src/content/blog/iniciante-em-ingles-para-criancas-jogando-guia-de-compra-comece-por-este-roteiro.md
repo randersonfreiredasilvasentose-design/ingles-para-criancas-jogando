@@ -2,7 +2,7 @@
 title: "Iniciante em Inglês para crianças jogando guia de compra? Comece por Este Roteiro Simples"
 description: "Iniciante em Inglês para crianças jogando guia de compra? Comece por Este Roteiro Simples"
 pubDate: "2026-12-30"
-heroImage: "/images/iniciante-em-ingles-para-criancas-jogando-guia-de-compra-comece-por-este-roteiro.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogo pedagógico em inglês"

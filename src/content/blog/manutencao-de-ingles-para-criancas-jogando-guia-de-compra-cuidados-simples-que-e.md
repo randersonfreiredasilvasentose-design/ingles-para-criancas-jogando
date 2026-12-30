@@ -2,7 +2,7 @@
 title: "Manutenção de Inglês para crianças jogando guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Inglês para crianças jogando guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-30"
-heroImage: "/images/manutencao-de-ingles-para-criancas-jogando-guia-de-compra-cuidados-simples-que-e.jpg"
+heroImage: "https://images.pexels.com/photos/4482013/pexels-photo-4482013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

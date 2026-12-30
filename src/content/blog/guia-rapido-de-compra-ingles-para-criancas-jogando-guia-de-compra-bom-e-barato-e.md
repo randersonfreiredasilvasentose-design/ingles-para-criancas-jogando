@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Inglês para crianças jogando guia de compra Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Inglês para crianças jogando guia de compra Bom e Barato Existe?"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-rapido-de-compra-ingles-para-criancas-jogando-guia-de-compra-bom-e-barato-e.jpg"
+heroImage: "https://images.pexels.com/photos/20232007/pexels-photo-20232007.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aplicativo de aprendizagem infantil"

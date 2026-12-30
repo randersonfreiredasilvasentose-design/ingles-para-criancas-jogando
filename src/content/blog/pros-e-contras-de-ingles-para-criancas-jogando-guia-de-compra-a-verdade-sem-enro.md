@@ -2,7 +2,7 @@
 title: "Prós e Contras de Inglês para crianças jogando guia de compra: A Verdade Sem Enrolação"
 description: "Prós e Contras de Inglês para crianças jogando guia de compra: A Verdade Sem Enrolação"
 pubDate: "2026-12-30"
-heroImage: "/images/pros-e-contras-de-ingles-para-criancas-jogando-guia-de-compra-a-verdade-sem-enro.jpg"
+heroImage: "https://images.pexels.com/photos/3859917/pexels-photo-3859917.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "pros"
   - "contras"

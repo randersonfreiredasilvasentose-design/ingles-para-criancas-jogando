@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom inglês para crianças jogando guia de compra Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom inglês para crianças jogando guia de compra Precisa Ter"
 pubDate: "2026-12-30"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-ingles-para-criancas-jogando-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/8613120/pexels-photo-8613120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos"

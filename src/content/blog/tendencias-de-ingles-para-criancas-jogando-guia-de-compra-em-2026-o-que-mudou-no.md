@@ -2,7 +2,7 @@
 title: "Tendências de Inglês para crianças jogando guia de compra em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Inglês para crianças jogando guia de compra em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-30"
-heroImage: "/images/tendencias-de-ingles-para-criancas-jogando-guia-de-compra-em-2026-o-que-mudou-no.jpg"
+heroImage: "https://images.pexels.com/photos/8471967/pexels-photo-8471967.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos de aprendizagem"
