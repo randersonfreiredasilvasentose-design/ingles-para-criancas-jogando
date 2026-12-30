@@ -2,7 +2,7 @@
 title: "Testei Inglês para crianças jogando dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Inglês para crianças jogando dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-30"
-heroImage: "/images/testei-ingles-para-criancas-jogando-duvidas-frequentes-por-30-dias-o-que-realmen.jpg"
+heroImage: "https://images.pexels.com/photos/32218635/pexels-photo-32218635.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês"
   - "jogos educativos"

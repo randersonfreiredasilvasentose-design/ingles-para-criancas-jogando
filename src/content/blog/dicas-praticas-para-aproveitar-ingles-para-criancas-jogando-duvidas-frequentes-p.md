@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Inglês para crianças jogando dúvidas frequentes por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Inglês para crianças jogando dúvidas frequentes por Muito Mais Tempo"
 pubDate: "2026-12-30"
-heroImage: "/images/dicas-praticas-para-aproveitar-ingles-para-criancas-jogando-duvidas-frequentes-p.jpg"
+heroImage: "https://images.pexels.com/photos/23224897/pexels-photo-23224897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino bilíngue"

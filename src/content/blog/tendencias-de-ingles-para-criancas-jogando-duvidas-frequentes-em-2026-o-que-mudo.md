@@ -2,7 +2,7 @@
 title: "Tendências de Inglês para crianças jogando dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Inglês para crianças jogando dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-30"
-heroImage: "/images/tendencias-de-ingles-para-criancas-jogando-duvidas-frequentes-em-2026-o-que-mudo.jpg"
+heroImage: "https://images.pexels.com/photos/8087863/pexels-photo-8087863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação"
   - "ensino de idiomas"

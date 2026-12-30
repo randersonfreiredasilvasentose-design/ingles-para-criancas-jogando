@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Inglês para crianças jogando dúvidas frequentes: 8 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Inglês para crianças jogando dúvidas frequentes: 8 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-30"
-heroImage: "/images/cuidado-antes-de-comprar-ingles-para-criancas-jogando-duvidas-frequentes-8-erros.jpg"
+heroImage: "https://images.pexels.com/photos/26609331/pexels-photo-26609331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Inglês para crianças"
   - "aprender inglês online"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Inglês para crianças jogando guia de compra por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Inglês para crianças jogando guia de compra por Muito Mais Tempo"
 pubDate: "2026-12-30"
-heroImage: "/images/dicas-praticas-para-aproveitar-ingles-para-criancas-jogando-guia-de-compra-por-m.jpg"
+heroImage: "https://images.pexels.com/photos/12956020/pexels-photo-12956020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "idiomas para crianças"

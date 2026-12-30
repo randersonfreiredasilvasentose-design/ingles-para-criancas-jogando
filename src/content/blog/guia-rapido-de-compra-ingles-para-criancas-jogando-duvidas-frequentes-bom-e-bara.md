@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Inglês para crianças jogando dúvidas frequentes Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Inglês para crianças jogando dúvidas frequentes Bom e Barato Existe?"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-rapido-de-compra-ingles-para-criancas-jogando-duvidas-frequentes-bom-e-bara.jpg"
+heroImage: "https://images.pexels.com/photos/3985097/pexels-photo-3985097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos pedagógicos"

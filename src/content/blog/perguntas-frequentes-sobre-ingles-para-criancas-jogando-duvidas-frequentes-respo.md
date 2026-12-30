@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Inglês para crianças jogando dúvidas frequentes Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Inglês para crianças jogando dúvidas frequentes Respondidas por Especialistas"
 pubDate: "2026-12-30"
-heroImage: "/images/perguntas-frequentes-sobre-ingles-para-criancas-jogando-duvidas-frequentes-respo.jpg"
+heroImage: "https://images.pexels.com/photos/8618027/pexels-photo-8618027.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "idiomas"

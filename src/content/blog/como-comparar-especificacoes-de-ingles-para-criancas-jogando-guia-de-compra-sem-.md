@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Inglês para crianças jogando guia de compra Sem Confusão"
 description: "Como Comparar Especificações de Inglês para crianças jogando guia de compra Sem Confusão"
 pubDate: "2026-12-30"
-heroImage: "/images/como-comparar-especificacoes-de-ingles-para-criancas-jogando-guia-de-compra-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/8087863/pexels-photo-8087863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "inglês para crianças"

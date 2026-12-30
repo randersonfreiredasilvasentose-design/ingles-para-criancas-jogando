@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual inglês para crianças jogando dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual inglês para crianças jogando dúvidas frequentes Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-30"
-heroImage: "/images/veredito-final-qual-ingles-para-criancas-jogando-duvidas-frequentes-vale-mais-a-.jpg"
+heroImage: "https://images.pexels.com/photos/30472679/pexels-photo-30472679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "veredito"
   - "final"

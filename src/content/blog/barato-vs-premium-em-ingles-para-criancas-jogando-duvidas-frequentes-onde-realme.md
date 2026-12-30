@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Inglês para crianças jogando dúvidas frequentes: Onde Realmente Compensa Investir?"
 description: "Decida entre cursos baratos e premium para ensinar inglês às crianças. Descubra quando vale a pena investir mais."
 pubDate: "2026-12-30"
-heroImage: "/images/barato-vs-premium-em-ingles-para-criancas-jogando-duvidas-frequentes-onde-realme.jpg"
+heroImage: "https://images.pexels.com/photos/3874422/pexels-photo-3874422.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cursos online para crianças"
   - "aprendizado do idioma inglês"

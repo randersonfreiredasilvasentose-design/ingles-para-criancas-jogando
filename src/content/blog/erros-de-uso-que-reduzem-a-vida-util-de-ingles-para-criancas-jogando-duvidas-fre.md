@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Inglês para crianças jogando dúvidas frequentes"
 description: "Erros de Uso que Reduzem a Vida Útil de Inglês para crianças jogando dúvidas frequentes"
 pubDate: "2026-12-30"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-ingles-para-criancas-jogando-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/3683207/pexels-photo-3683207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "erros"
   - "reduzem"

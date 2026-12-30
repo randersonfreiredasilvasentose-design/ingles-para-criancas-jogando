@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 3 Destaques em Inglês para crianças jogando guia de compra"
 description: "Ranking Atualizado: Top 3 Destaques em Inglês para crianças jogando guia de compra"
 pubDate: "2026-12-30"
-heroImage: "/images/ranking-atualizado-top-3-destaques-em-ingles-para-criancas-jogando-guia-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/6974736/pexels-photo-6974736.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "idiomas para crianças"

@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom inglês para crianças jogando dúvidas frequentes Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom inglês para crianças jogando dúvidas frequentes Precisa Ter"
 pubDate: "2026-12-30"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-ingles-para-criancas-jogando-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "recursos"
   - "indispensaveis"

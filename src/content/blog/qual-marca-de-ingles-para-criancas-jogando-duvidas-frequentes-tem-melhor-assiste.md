@@ -2,7 +2,7 @@
 title: "Qual Marca de Inglês para crianças jogando dúvidas frequentes Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Inglês para crianças jogando dúvidas frequentes Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-30"
-heroImage: "/images/qual-marca-de-ingles-para-criancas-jogando-duvidas-frequentes-tem-melhor-assiste.jpg"
+heroImage: "https://images.pexels.com/photos/6482237/pexels-photo-6482237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de idiomas"
   - "ensino infantil"

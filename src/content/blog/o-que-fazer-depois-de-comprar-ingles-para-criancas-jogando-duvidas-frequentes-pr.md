@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Inglês para crianças jogando dúvidas frequentes: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Inglês para crianças jogando dúvidas frequentes: Primeiros Ajustes"
 pubDate: "2026-12-30"
-heroImage: "/images/o-que-fazer-depois-de-comprar-ingles-para-criancas-jogando-duvidas-frequentes-pr.jpg"
+heroImage: "https://images.pexels.com/photos/33769336/pexels-photo-33769336.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "inglês儿童，学习英语应用程序，家长指南，常见问题解答]请将上述内容中的最后一行标签部分翻译成中文。"

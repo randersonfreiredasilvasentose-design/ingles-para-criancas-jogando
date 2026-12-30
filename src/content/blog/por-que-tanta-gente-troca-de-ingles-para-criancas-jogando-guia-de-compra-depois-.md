@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Inglês para crianças jogando guia de compra Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Inglês para crianças jogando guia de compra Depois de Poucos Meses?"
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-tanta-gente-troca-de-ingles-para-criancas-jogando-guia-de-compra-depois-.jpg"
+heroImage: "https://images.pexels.com/photos/19735045/pexels-photo-19735045.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para criança"
   - "jogos educativos"
