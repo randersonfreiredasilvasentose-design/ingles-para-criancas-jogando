@@ -2,7 +2,7 @@
 title: "Estratégias avançadas que transformam inglês para crianças jogando manutenção em hábito."
 description: "Estratégias avançadas que transformam inglês para crianças jogando manutenção em hábito."
 pubDate: "2026-12-30"
-heroImage: "/images/estrategias-avancadas-que-transformam-ingles-para-criancas-jogando-manutencao-em.jpg"
+heroImage: "https://images.pexels.com/photos/7489087/pexels-photo-7489087.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "jogos educativos"

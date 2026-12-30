@@ -2,7 +2,7 @@
 title: "Prós e Contras de Inglês para crianças jogando vale a pena: A Verdade Sem Enrolação"
 description: "Prós e Contras de Inglês para crianças jogando vale a pena: A Verdade Sem Enrolação"
 pubDate: "2026-12-30"
-heroImage: "/images/pros-e-contras-de-ingles-para-criancas-jogando-vale-a-pena-a-verdade-sem-enrolac.jpg"
+heroImage: "https://images.pexels.com/photos/3859917/pexels-photo-3859917.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

@@ -2,7 +2,7 @@
 title: "Qual equipamento escolher para impulsionar inglês para crianças jogando manutenção?"
 description: "Qual equipamento escolher para impulsionar inglês para crianças jogando manutenção?"
 pubDate: "2026-12-30"
-heroImage: "/images/qual-equipamento-escolher-para-impulsionar-ingles-para-criancas-jogando-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/12920614/pexels-photo-12920614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado inglês crianças"
   - "jogos educacionais"

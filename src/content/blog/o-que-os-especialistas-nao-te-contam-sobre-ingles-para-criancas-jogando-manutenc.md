@@ -2,7 +2,7 @@
 title: "O que os especialistas não te contam sobre inglês para crianças jogando manutenção."
 description: "O que os especialistas não te contam sobre inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/o-que-os-especialistas-nao-te-contam-sobre-ingles-para-criancas-jogando-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/10787344/pexels-photo-10787344.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino online crianças"

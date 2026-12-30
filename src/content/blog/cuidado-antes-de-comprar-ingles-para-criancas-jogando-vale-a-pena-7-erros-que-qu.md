@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Inglês para crianças jogando vale a pena: 7 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Inglês para crianças jogando vale a pena: 7 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-30"
-heroImage: "/images/cuidado-antes-de-comprar-ingles-para-criancas-jogando-vale-a-pena-7-erros-que-qu.jpg"
+heroImage: "https://images.pexels.com/photos/38887943/pexels-photo-38887943.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender ingles para crianças"
   - "inglês através do jogo"

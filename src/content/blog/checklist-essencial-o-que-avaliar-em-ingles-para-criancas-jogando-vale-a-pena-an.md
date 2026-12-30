@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Inglês para crianças jogando vale a pena Antes de Fechar Pedido"
 description: "Escolher o melhor programa em inglês para crianças pode ser desafiador. Descubra nossos critérios práticos e uma tabela comparativa que te ajudarão a tomar essa decisão importante."
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-ingles-para-criancas-jogando-vale-a-pena-an.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem em inglês para crianças"
   - "jogos educativos"

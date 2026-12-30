@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Inglês para crianças jogando vale a pena que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Inglês para crianças jogando vale a pena que Você Precisa Saber"
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-e-verdades-sobre-ingles-para-criancas-jogando-vale-a-pena-que-voce-precisa.jpg"
+heroImage: "https://images.pexels.com/photos/10016886/pexels-photo-10016886.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Inglês para crianças"
   - "jogos educativos"

@@ -2,7 +2,7 @@
 title: "Retorno garantido: como monetizar ou aproveitar melhor inglês para crianças jogando manutenção."
 description: "Retorno garantido: como monetizar ou aproveitar melhor inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/retorno-garantido-como-monetizar-ou-aproveitar-melhor-ingles-para-criancas-jogan.jpg"
+heroImage: "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

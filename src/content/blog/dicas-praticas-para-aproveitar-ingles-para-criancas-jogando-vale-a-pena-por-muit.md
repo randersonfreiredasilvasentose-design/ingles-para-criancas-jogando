@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Inglês para crianças jogando vale a pena por Muito Mais Tempo"
 description: "Descubra as melhores dicas para aproveitar ao máximo o aprendizado de inglês através dos jogos e aplicativos educacionais direcionados a crianças. Saiba como escolher os recursos mais eficazes e divertidos."
 pubDate: "2026-12-30"
-heroImage: "/images/dicas-praticas-para-aproveitar-ingles-para-criancas-jogando-vale-a-pena-por-muit.jpg"
+heroImage: "https://images.pexels.com/photos/12955537/pexels-photo-12955537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprendizado interativo"

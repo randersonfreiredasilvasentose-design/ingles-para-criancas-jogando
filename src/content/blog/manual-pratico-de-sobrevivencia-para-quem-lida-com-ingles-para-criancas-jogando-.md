@@ -2,7 +2,7 @@
 title: "Manual prático de sobrevivência para quem lida com inglês para crianças jogando manutenção."
 description: "Descubra as melhores estratégias para manter o interesse das crianças no aprendizado de inglês através do uso criativo e prático dos jogos. Neste guia completo, você encontrará tudo que precisa saber sobre como escolher os recursos certos."
 pubDate: "2026-12-30"
-heroImage: "/images/manual-pratico-de-sobrevivencia-para-quem-lida-com-ingles-para-criancas-jogando-.jpg"
+heroImage: "https://images.pexels.com/photos/29202648/pexels-photo-29202648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogo manutenção"

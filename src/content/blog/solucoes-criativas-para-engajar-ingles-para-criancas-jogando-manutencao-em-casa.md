@@ -2,7 +2,7 @@
 title: "Soluções criativas para engajar inglês para crianças jogando manutenção em casa."
 description: "Soluções criativas para engajar inglês para crianças jogando manutenção em casa."
 pubDate: "2026-12-30"
-heroImage: "/images/solucoes-criativas-para-engajar-ingles-para-criancas-jogando-manutencao-em-casa.jpg"
+heroImage: "https://images.pexels.com/photos/29202645/pexels-photo-29202645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "inglês para crianças"

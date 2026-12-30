@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Inglês para crianças jogando vale a pena Nos Últimos Meses [2026]"
 description: "Descubra as últimas inovações em jogos educativos para aprender inglês de forma divertida e eficiente. Nosso guia detalha os melhores métodos e ferramentas disponíveis no mercado atual."
 pubDate: "2026-12-30"
-heroImage: "/images/tudo-que-mudou-em-ingles-para-criancas-jogando-vale-a-pena-nos-ultimos-meses-202.jpg"
+heroImage: "https://images.pexels.com/photos/6623796/pexels-photo-6623796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tudo"
   - "mudou"

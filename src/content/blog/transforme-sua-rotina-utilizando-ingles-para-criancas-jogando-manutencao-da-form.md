@@ -2,7 +2,7 @@
 title: "Transforme sua rotina utilizando inglês para crianças jogando manutenção da forma certa."
 description: "Descubra como tornar o aprendizado do inglês uma brincadeira para as crianças. Confira nossas dicas e recomendações de programas que misturam diversão e educação."
 pubDate: "2026-12-30"
-heroImage: "/images/transforme-sua-rotina-utilizando-ingles-para-criancas-jogando-manutencao-da-form.jpg"
+heroImage: "https://images.pexels.com/photos/4389795/pexels-photo-4389795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino interativo"

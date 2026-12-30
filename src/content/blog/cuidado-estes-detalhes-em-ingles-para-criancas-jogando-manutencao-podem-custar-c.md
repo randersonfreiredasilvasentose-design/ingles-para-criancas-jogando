@@ -2,7 +2,7 @@
 title: "Cuidado! Estes detalhes em inglês para crianças jogando manutenção podem custar caro."
 description: "Cuidado! Estes detalhes em inglês para crianças jogando manutenção podem custar caro."
 pubDate: "2026-12-30"
-heroImage: "/images/cuidado-estes-detalhes-em-ingles-para-criancas-jogando-manutencao-podem-custar-c.jpg"
+heroImage: "https://images.pexels.com/photos/6043012/pexels-photo-6043012.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Inglês para crianças jogando vale a pena Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Inglês para crianças jogando vale a pena Que Valem Cada Centavo"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-ingles-para-criancas-jogando-vale-a-pena-que.jpg"
+heroImage: "https://images.pexels.com/photos/8654582/pexels-photo-8654582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "custo"

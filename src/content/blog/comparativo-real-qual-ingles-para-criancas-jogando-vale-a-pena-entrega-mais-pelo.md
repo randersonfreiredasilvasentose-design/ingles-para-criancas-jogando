@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual inglês para crianças jogando vale a pena Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual inglês para crianças jogando vale a pena Entrega Mais pelo Preço?"
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-real-qual-ingles-para-criancas-jogando-vale-a-pena-entrega-mais-pelo.jpg"
+heroImage: "https://images.pexels.com/photos/5789959/pexels-photo-5789959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprender idiomas através de jogos"

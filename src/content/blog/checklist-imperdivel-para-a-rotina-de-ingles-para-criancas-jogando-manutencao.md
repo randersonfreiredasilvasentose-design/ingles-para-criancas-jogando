@@ -2,7 +2,7 @@
 title: "Checklist imperdível para a rotina de inglês para crianças jogando manutenção."
 description: "Checklist imperdível para a rotina de inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-imperdivel-para-a-rotina-de-ingles-para-criancas-jogando-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/10565586/pexels-photo-10565586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado infantil"
   - "rotina diária"

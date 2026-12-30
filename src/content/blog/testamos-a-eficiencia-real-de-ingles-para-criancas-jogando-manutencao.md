@@ -2,7 +2,7 @@
 title: "Testamos a eficiência real de inglês para crianças jogando manutenção."
 description: "Testamos a eficiência real de inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/testamos-a-eficiencia-real-de-ingles-para-criancas-jogando-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/37839228/pexels-photo-37839228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprendizado interativo"
