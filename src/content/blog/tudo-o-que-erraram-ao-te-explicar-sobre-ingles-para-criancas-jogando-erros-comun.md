@@ -2,7 +2,7 @@
 title: "Tudo o que erraram ao te explicar sobre inglês para crianças jogando erros comuns."
 description: "Descubra por que muitas abordagens tradicionais de ensino de inglês podem não ser adequadas para crianças e quais métodos realmente funcionam."
 pubDate: "2026-12-30"
-heroImage: "/images/tudo-o-que-erraram-ao-te-explicar-sobre-ingles-para-criancas-jogando-erros-comun.jpg"
+heroImage: "https://images.pexels.com/photos/40728903/pexels-photo-40728903.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "ensino de idiomas"

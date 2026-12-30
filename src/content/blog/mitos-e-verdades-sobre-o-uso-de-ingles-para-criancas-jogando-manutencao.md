@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o uso de inglês para crianças jogando manutenção."
 description: "Mitos e verdades sobre o uso de inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-e-verdades-sobre-o-uso-de-ingles-para-criancas-jogando-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/3859917/pexels-photo-3859917.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "aprendizagem do idioma ingles"

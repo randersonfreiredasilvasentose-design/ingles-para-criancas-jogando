@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir em inglês para crianças jogando manutenção?"
 description: "Será que vale a pena investir em inglês para crianças jogando manutenção?"
 pubDate: "2026-12-30"
-heroImage: "/images/sera-que-vale-a-pena-investir-em-ingles-para-criancas-jogando-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/19364586/pexels-photo-19364586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sera"
   - "vale"

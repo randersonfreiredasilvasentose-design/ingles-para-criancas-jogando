@@ -2,7 +2,7 @@
 title: "Como resolver os problemas mais comuns em inglês para crianças jogando manutenção."
 description: "Como resolver os problemas mais comuns em inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/como-resolver-os-problemas-mais-comuns-em-ingles-para-criancas-jogando-manutenca.jpg"
+heroImage: "https://images.pexels.com/photos/19364586/pexels-photo-19364586.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aprendizagem da língua inglesa"

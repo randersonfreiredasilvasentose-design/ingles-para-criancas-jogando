@@ -2,7 +2,7 @@
 title: "Por que especialistas alertam sobre inglês para crianças jogando erros comuns."
 description: "Por que especialistas alertam sobre inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-especialistas-alertam-sobre-ingles-para-criancas-jogando-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/7296367/pexels-photo-7296367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "programas de ensino"

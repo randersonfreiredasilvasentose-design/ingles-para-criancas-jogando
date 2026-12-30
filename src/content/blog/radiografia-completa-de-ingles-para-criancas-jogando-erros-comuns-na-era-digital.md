@@ -2,7 +2,7 @@
 title: "Radiografia completa de inglês para crianças jogando erros comuns na era digital."
 description: "Radiografia completa de inglês para crianças jogando erros comuns na era digital."
 pubDate: "2026-12-30"
-heroImage: "/images/radiografia-completa-de-ingles-para-criancas-jogando-erros-comuns-na-era-digital.jpg"
+heroImage: "https://images.pexels.com/photos/9785012/pexels-photo-9785012.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino digital"

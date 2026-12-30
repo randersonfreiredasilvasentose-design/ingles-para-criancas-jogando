@@ -2,7 +2,7 @@
 title: "Review definitivo: ferramentas para evitar inglês para crianças jogando erros comuns."
 description: "Descubra as melhores ferramentas para ensinar inglês às crianças sem cometer erros comuns. Compare opções e escolha a mais adequada ao seu filho."
 pubDate: "2026-12-30"
-heroImage: "/images/review-definitivo-ferramentas-para-evitar-ingles-para-criancas-jogando-erros-com.jpg"
+heroImage: "https://images.pexels.com/photos/27738382/pexels-photo-27738382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "ferramentas educacionais para crianças"

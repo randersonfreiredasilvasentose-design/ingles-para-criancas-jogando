@@ -2,7 +2,7 @@
 title: "Descubra como otimizar o inglês para crianças jogando manutenção hoje mesmo."
 description: "Descubra como otimizar o inglês para crianças jogando manutenção hoje mesmo."
 pubDate: "2026-12-30"
-heroImage: "/images/descubra-como-otimizar-o-ingles-para-criancas-jogando-manutencao-hoje-mesmo.jpg"
+heroImage: "https://images.pexels.com/photos/27738387/pexels-photo-27738387.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "educação interativa"

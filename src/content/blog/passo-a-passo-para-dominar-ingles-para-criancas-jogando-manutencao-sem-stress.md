@@ -2,7 +2,7 @@
 title: "Passo a passo para dominar inglês para crianças jogando manutenção sem stress."
 description: "Passo a passo para dominar inglês para crianças jogando manutenção sem stress."
 pubDate: "2026-12-30"
-heroImage: "/images/passo-a-passo-para-dominar-ingles-para-criancas-jogando-manutencao-sem-stress.jpg"
+heroImage: "https://images.pexels.com/photos/37839228/pexels-photo-37839228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de idiomas para crianças"
   - "jogos interativos em inglês"

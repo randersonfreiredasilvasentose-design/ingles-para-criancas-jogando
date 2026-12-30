@@ -2,7 +2,7 @@
 title: "Por que o inglês para crianças jogando manutenção falha na sua casa?"
 description: "Por que o inglês para crianças jogando manutenção falha na sua casa?"
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-o-ingles-para-criancas-jogando-manutencao-falha-na-sua-casa.jpg"
+heroImage: "https://images.pexels.com/photos/29202653/pexels-photo-29202653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino domiciliar"
   - "inglês infantil"

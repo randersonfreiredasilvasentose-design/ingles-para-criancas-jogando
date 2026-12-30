@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: qual a melhor abordagem para inglês para crianças jogando manutenção?"
 description: "Comparativo definitivo: qual a melhor abordagem para inglês para crianças jogando manutenção?"
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-definitivo-qual-a-melhor-abordagem-para-ingles-para-criancas-jogando.jpg"
+heroImage: "https://images.pexels.com/photos/4453084/pexels-photo-4453084.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de idiomas"
   - "ensino infantil"

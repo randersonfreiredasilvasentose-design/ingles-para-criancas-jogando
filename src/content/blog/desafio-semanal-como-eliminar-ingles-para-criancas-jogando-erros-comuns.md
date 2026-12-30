@@ -2,7 +2,7 @@
 title: "Desafio semanal: como eliminar inglês para crianças jogando erros comuns."
 description: "Desafio semanal: como eliminar inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/desafio-semanal-como-eliminar-ingles-para-criancas-jogando-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/7047302/pexels-photo-7047302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem do inglês para crianças"
   - "ensino infantil"

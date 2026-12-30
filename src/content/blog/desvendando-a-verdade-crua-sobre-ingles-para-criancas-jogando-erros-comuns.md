@@ -2,7 +2,7 @@
 title: "Desvendando a verdade crua sobre inglês para crianças jogando erros comuns."
 description: "Desvendando a verdade crua sobre inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/desvendando-a-verdade-crua-sobre-ingles-para-criancas-jogando-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/6037812/pexels-photo-6037812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado idiomas crianças"
   - "ensino inglês infância"

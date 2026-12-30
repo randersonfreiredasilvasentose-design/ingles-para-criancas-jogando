@@ -2,7 +2,7 @@
 title: "Checklist infalível para caçar inglês para crianças jogando erros comuns."
 description: "Checklist infalível para caçar inglês para crianças jogando erros comuns."
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-infalivel-para-cacar-ingles-para-criancas-jogando-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/31136712/pexels-photo-31136712.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem do idioma"
   - "aplicativos educacionais"

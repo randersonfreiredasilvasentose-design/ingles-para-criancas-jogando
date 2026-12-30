@@ -2,7 +2,7 @@
 title: "Erros críticos que você comete ao gerenciar inglês para crianças jogando manutenção."
 description: "Erros críticos que você comete ao gerenciar inglês para crianças jogando manutenção."
 pubDate: "2026-12-30"
-heroImage: "/images/erros-criticos-que-voce-comete-ao-gerenciar-ingles-para-criancas-jogando-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/8661618/pexels-photo-8661618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês"
   - "crianças"

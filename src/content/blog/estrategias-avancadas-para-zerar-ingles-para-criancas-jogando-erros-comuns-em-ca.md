@@ -2,7 +2,7 @@
 title: "Estratégias avançadas para zerar inglês para crianças jogando erros comuns em casa."
 description: "Estratégias avançadas para zerar inglês para crianças jogando erros comuns em casa."
 pubDate: "2026-12-30"
-heroImage: "/images/estrategias-avancadas-para-zerar-ingles-para-criancas-jogando-erros-comuns-em-ca.jpg"
+heroImage: "https://images.pexels.com/photos/32747053/pexels-photo-32747053.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos crianças"

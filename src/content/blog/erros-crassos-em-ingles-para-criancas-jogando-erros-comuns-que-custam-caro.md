@@ -2,7 +2,7 @@
 title: "Erros crassos em inglês para crianças jogando erros comuns que custam caro."
 description: "Erros crassos em inglês para crianças jogando erros comuns que custam caro."
 pubDate: "2026-12-30"
-heroImage: "/images/erros-crassos-em-ingles-para-criancas-jogando-erros-comuns-que-custam-caro.jpg"
+heroImage: "https://images.pexels.com/photos/37460086/pexels-photo-37460086.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem de idiomas"
   - "inglês infantil"

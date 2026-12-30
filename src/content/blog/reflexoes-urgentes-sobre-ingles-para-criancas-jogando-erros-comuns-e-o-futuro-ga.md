@@ -2,7 +2,7 @@
 title: "Reflexões urgentes sobre inglês para crianças jogando erros comuns e o futuro gamer."
 description: "Reflexões urgentes sobre inglês para crianças jogando erros comuns e o futuro gamer."
 pubDate: "2026-12-30"
-heroImage: "/images/reflexoes-urgentes-sobre-ingles-para-criancas-jogando-erros-comuns-e-o-futuro-ga.jpg"
+heroImage: "https://images.pexels.com/photos/8471967/pexels-photo-8471967.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "gamificação"

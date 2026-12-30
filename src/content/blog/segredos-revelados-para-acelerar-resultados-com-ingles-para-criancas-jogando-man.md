@@ -2,7 +2,7 @@
 title: "Segredos revelados para acelerar resultados com inglês para crianças jogando manutenção."
 description: "Descubra os segredos para acelerar o aprendizado do inglês em crianças através de jogos e manutenção linguística. Aprenda a escolher as melhores opções com nossa análise detalhada."
 pubDate: "2026-12-30"
-heroImage: "/images/segredos-revelados-para-acelerar-resultados-com-ingles-para-criancas-jogando-man.jpg"
+heroImage: "https://images.pexels.com/photos/8613090/pexels-photo-8613090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender ingles"
   - "jogos educativos"

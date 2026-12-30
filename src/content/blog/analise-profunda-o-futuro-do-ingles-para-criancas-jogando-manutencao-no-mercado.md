@@ -2,7 +2,7 @@
 title: "Análise profunda: o futuro do inglês para crianças jogando manutenção no mercado."
 description: "Análise profunda: o futuro do inglês para crianças jogando manutenção no mercado."
 pubDate: "2026-12-30"
-heroImage: "/images/analise-profunda-o-futuro-do-ingles-para-criancas-jogando-manutencao-no-mercado.jpg"
+heroImage: "https://images.pexels.com/photos/30869089/pexels-photo-30869089.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado infantil"
   - "jogos interativos"
