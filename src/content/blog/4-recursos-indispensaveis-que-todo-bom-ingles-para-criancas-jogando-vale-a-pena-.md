@@ -2,7 +2,7 @@
 title: "4 Recursos Indispensáveis que Todo Bom inglês para crianças jogando vale a pena Precisa Ter"
 description: "4 Recursos Indispensáveis que Todo Bom inglês para crianças jogando vale a pena Precisa Ter"
 pubDate: "2026-12-30"
-heroImage: "/images/4-recursos-indispensaveis-que-todo-bom-ingles-para-criancas-jogando-vale-a-pena-.jpg"
+heroImage: "https://images.pexels.com/photos/8087871/pexels-photo-8087871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educacionais para crianças"
   - "ensino do inglês às crianças"

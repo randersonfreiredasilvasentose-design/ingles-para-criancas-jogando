@@ -2,7 +2,7 @@
 title: "Avaliação detalhada: testamos a eficácia do inglês para crianças jogando melhores marcas"
 description: "Avaliação detalhada: testamos a eficácia do inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/avaliacao-detalhada-testamos-a-eficacia-do-ingles-para-criancas-jogando-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/6749766/pexels-photo-6749766.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

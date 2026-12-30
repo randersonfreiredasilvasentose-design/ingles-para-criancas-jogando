@@ -2,7 +2,7 @@
 title: "Descubra como inglês para crianças jogando melhores marcas transforma o aprendizado em diversão pura"
 description: "Descubra como inglês para crianças jogando melhores marcas transforma o aprendizado em diversão pura"
 pubDate: "2026-12-30"
-heroImage: "/images/descubra-como-ingles-para-criancas-jogando-melhores-marcas-transforma-o-aprendiz.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educacionais em português"

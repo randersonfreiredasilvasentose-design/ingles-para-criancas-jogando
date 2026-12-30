@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Inglês para crianças jogando vale a pena Sem Confusão"
 description: "Descubra as melhores opções para aprender inglês com jogos educativos e escolha o método mais adequado para crianças. Conheça os prós e contras antes de comprar."
 pubDate: "2026-12-30"
-heroImage: "/images/como-comparar-especificacoes-de-ingles-para-criancas-jogando-vale-a-pena-sem-con.jpg"
+heroImage: "https://images.pexels.com/photos/8087865/pexels-photo-8087865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogo educativo"
   - "aprendizagem do idioma"

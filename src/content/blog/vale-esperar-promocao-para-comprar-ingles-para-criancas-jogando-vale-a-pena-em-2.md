@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Inglês para crianças jogando vale a pena em 2026?"
 description: "Vale Esperar Promoção para Comprar Inglês para crianças jogando vale a pena em 2026?"
 pubDate: "2026-12-30"
-heroImage: "/images/vale-esperar-promocao-para-comprar-ingles-para-criancas-jogando-vale-a-pena-em-2.jpg"
+heroImage: "https://images.pexels.com/photos/8087871/pexels-photo-8087871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aprendizado interativo"

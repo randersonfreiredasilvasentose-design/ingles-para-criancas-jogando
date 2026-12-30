@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Inglês para crianças jogando vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Inglês para crianças jogando vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-30"
-heroImage: "/images/para-quem-e-indicado-ingles-para-criancas-jogando-vale-a-pena-descubra-se-serve-.jpg"
+heroImage: "https://images.pexels.com/photos/33348034/pexels-photo-33348034.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Inglês para crianças"
   - "ensino interativo"

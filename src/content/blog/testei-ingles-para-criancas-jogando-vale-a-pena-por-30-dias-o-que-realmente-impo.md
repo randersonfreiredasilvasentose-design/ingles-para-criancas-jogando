@@ -2,7 +2,7 @@
 title: "Testei Inglês para crianças jogando vale a pena por 30 Dias: O Que Realmente Importa"
 description: "Testei Inglês para crianças jogando vale a pena por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-30"
-heroImage: "/images/testei-ingles-para-criancas-jogando-vale-a-pena-por-30-dias-o-que-realmente-impo.jpg"
+heroImage: "https://images.pexels.com/photos/5715071/pexels-photo-5715071.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender inglês crianças"
   - "ensino adaptativo"

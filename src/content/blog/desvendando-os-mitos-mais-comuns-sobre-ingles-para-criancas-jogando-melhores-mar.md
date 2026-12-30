@@ -2,7 +2,7 @@
 title: "Desvendando os mitos mais comuns sobre inglês para crianças jogando melhores marcas"
 description: "Desvendando os mitos mais comuns sobre inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/desvendando-os-mitos-mais-comuns-sobre-ingles-para-criancas-jogando-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/6623860/pexels-photo-6623860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

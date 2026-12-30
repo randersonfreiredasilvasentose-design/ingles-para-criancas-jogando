@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Inglês para crianças jogando vale a pena com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Inglês para crianças jogando vale a pena com Ótimo Custo-Benefício"
 pubDate: "2026-12-30"
-heroImage: "/images/os-9-melhores-modelos-de-ingles-para-criancas-jogando-vale-a-pena-com-otimo-cust.jpg"
+heroImage: "https://images.pexels.com/photos/6482237/pexels-photo-6482237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "aprendizagem do idioma"

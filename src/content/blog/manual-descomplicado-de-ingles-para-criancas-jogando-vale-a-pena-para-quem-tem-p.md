@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Inglês para crianças jogando vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Inglês para crianças jogando vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-30"
-heroImage: "/images/manual-descomplicado-de-ingles-para-criancas-jogando-vale-a-pena-para-quem-tem-p.jpg"
+heroImage: "https://images.pexels.com/photos/29931722/pexels-photo-29931722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "ensino eficiente"

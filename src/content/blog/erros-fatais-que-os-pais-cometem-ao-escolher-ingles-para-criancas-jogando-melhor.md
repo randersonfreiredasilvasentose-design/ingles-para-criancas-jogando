@@ -2,7 +2,7 @@
 title: "Erros fatais que os pais cometem ao escolher inglês para crianças jogando melhores marcas"
 description: "Erros fatais que os pais cometem ao escolher inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/erros-fatais-que-os-pais-cometem-ao-escolher-ingles-para-criancas-jogando-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/3985095/pexels-photo-3985095.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de idiomas"
   - "inglês para crianças"

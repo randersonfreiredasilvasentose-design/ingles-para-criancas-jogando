@@ -2,7 +2,7 @@
 title: "Será que o método de inglês para crianças jogando melhores marcas funciona para todas as idades?"
 description: "Será que o método de inglês para crianças jogando melhores marcas funciona para todas as idades?"
 pubDate: "2026-12-30"
-heroImage: "/images/sera-que-o-metodo-de-ingles-para-criancas-jogando-melhores-marcas-funciona-para-.jpg"
+heroImage: "https://images.pexels.com/photos/27738382/pexels-photo-27738382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês"
   - "crianças"

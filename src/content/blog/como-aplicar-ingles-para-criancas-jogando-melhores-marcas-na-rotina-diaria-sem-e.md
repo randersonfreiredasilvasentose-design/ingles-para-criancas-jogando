@@ -2,7 +2,7 @@
 title: "Como aplicar inglês para crianças jogando melhores marcas na rotina diária sem estresse"
 description: "Como aplicar inglês para crianças jogando melhores marcas na rotina diária sem estresse"
 pubDate: "2026-12-30"
-heroImage: "/images/como-aplicar-ingles-para-criancas-jogando-melhores-marcas-na-rotina-diaria-sem-e.jpg"
+heroImage: "https://images.pexels.com/photos/6157558/pexels-photo-6157558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "aplicar"

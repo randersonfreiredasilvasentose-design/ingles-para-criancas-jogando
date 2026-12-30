@@ -2,7 +2,7 @@
 title: "Análise crítica: inglês para crianças jogando melhores marcas vale realmente o investimento?"
 description: "Análise crítica: inglês para crianças jogando melhores marcas vale realmente o investimento?"
 pubDate: "2026-12-30"
-heroImage: "/images/analise-critica-ingles-para-criancas-jogando-melhores-marcas-vale-realmente-o-in.jpg"
+heroImage: "https://images.pexels.com/photos/19891034/pexels-photo-19891034.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educacionais"

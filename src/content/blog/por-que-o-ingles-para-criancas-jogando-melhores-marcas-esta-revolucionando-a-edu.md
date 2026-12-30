@@ -2,7 +2,7 @@
 title: "Por que o inglês para crianças jogando melhores marcas está revolucionando a educação bilíngue hoje"
 description: "Por que o inglês para crianças jogando melhores marcas está revolucionando a educação bilíngue hoje"
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-o-ingles-para-criancas-jogando-melhores-marcas-esta-revolucionando-a-edu.jpg"
+heroImage: "https://images.pexels.com/photos/31196409/pexels-photo-31196409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação bilíngue"
   - "jogos educativos"

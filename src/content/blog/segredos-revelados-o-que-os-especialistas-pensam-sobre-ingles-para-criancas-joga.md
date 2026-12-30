@@ -2,7 +2,7 @@
 title: "Segredos revelados: o que os especialistas pensam sobre inglês para crianças jogando melhores marcas"
 description: "Segredos revelados: o que os especialistas pensam sobre inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/segredos-revelados-o-que-os-especialistas-pensam-sobre-ingles-para-criancas-joga.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de idiomas"
   - "inglês para crianças"

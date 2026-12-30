@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: as principais opções de inglês para crianças jogando melhores marcas no mercado"
 description: "Comparativo definitivo: as principais opções de inglês para crianças jogando melhores marcas no mercado"
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-definitivo-as-principais-opcoes-de-ingles-para-criancas-jogando-melh.jpg"
+heroImage: "https://images.pexels.com/photos/8923994/pexels-photo-8923994.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender ingles crianças"
   - "jogos educativos para criança"

@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Inglês para crianças jogando vale a pena Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Inglês para crianças jogando vale a pena Respondidas por Especialistas"
 pubDate: "2026-12-30"
-heroImage: "/images/perguntas-frequentes-sobre-ingles-para-criancas-jogando-vale-a-pena-respondidas-.jpg"
+heroImage: "https://images.pexels.com/photos/8087860/pexels-photo-8087860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "jogos educativos em inglês"

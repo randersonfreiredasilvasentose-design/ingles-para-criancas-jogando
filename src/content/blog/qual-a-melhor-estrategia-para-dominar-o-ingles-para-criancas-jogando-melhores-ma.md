@@ -2,7 +2,7 @@
 title: "Qual a melhor estratégia para dominar o inglês para crianças jogando melhores marcas em 2024?"
 description: "Qual a melhor estratégia para dominar o inglês para crianças jogando melhores marcas em 2024?"
 pubDate: "2026-12-30"
-heroImage: "/images/qual-a-melhor-estrategia-para-dominar-o-ingles-para-criancas-jogando-melhores-ma.jpg"
+heroImage: "https://images.pexels.com/photos/8087865/pexels-photo-8087865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "jogos educativos interativos"
