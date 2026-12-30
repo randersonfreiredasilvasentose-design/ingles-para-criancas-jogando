@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Inglês para crianças jogando comparativos: 10 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Inglês para crianças jogando comparativos: 10 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-30"
-heroImage: "/images/cuidado-antes-de-comprar-ingles-para-criancas-jogando-comparativos-10-erros-que-.jpg"
+heroImage: "https://images.pexels.com/photos/7156123/pexels-photo-7156123.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino"
   - "idiomas"

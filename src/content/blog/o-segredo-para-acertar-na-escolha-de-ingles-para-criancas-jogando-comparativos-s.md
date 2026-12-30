@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Inglês para crianças jogando comparativos Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Inglês para crianças jogando comparativos Sem Depender de Vendedor"
 pubDate: "2026-12-30"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-ingles-para-criancas-jogando-comparativos-s.jpg"
+heroImage: "https://images.pexels.com/photos/6130569/pexels-photo-6130569.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de inglês"
   - "educação infantil"

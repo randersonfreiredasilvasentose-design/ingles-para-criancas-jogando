@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Inglês para crianças jogando comparativos para Quem Tem Pressa"
 description: "Manual Descomplicado de Inglês para crianças jogando comparativos para Quem Tem Pressa"
 pubDate: "2026-12-30"
-heroImage: "/images/manual-descomplicado-de-ingles-para-criancas-jogando-comparativos-para-quem-tem-.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprendizado comparativo"

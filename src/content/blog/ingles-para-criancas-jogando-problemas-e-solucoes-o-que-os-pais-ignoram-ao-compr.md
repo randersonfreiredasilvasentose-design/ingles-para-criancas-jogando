@@ -2,7 +2,7 @@
 title: "Inglês para crianças jogando problemas e soluções: o que os pais ignoram ao comprar headsets gamer"
 description: "Inglês para crianças jogando problemas e soluções: o que os pais ignoram ao comprar headsets gamer"
 pubDate: "2026-12-30"
-heroImage: "/images/ingles-para-criancas-jogando-problemas-e-solucoes-o-que-os-pais-ignoram-ao-compr.jpg"
+heroImage: "https://images.pexels.com/photos/7046718/pexels-photo-7046718.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês"
   - "crianças"

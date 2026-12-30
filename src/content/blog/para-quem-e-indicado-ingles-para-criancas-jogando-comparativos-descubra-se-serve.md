@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Inglês para crianças jogando comparativos? Descubra se Serve para Você"
 description: "Para Quem É Indicado Inglês para crianças jogando comparativos? Descubra se Serve para Você"
 pubDate: "2026-12-30"
-heroImage: "/images/para-quem-e-indicado-ingles-para-criancas-jogando-comparativos-descubra-se-serve.jpg"
+heroImage: "https://images.pexels.com/photos/6936389/pexels-photo-6936389.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprendizagem interativa"

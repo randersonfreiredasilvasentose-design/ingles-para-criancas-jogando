@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Inglês para crianças jogando comparativos Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Inglês para crianças jogando comparativos Respondidas por Especialistas"
 pubDate: "2026-12-30"
-heroImage: "/images/perguntas-frequentes-sobre-ingles-para-criancas-jogando-comparativos-respondidas.jpg"
+heroImage: "https://images.pexels.com/photos/8087864/pexels-photo-8087864.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem ativa"
   - "inglês infantil"

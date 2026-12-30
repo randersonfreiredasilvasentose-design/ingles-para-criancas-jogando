@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Inglês para crianças jogando comparativos"
 description: "Erros de Uso que Reduzem a Vida Útil de Inglês para crianças jogando comparativos"
 pubDate: "2026-12-30"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-ingles-para-criancas-jogando-comparativo.jpg"
+heroImage: "https://images.pexels.com/photos/12352094/pexels-photo-12352094.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "jogos educativos"

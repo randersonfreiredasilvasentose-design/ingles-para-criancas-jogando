@@ -2,7 +2,7 @@
 title: "Quanto Custa Inglês para crianças jogando comparativos Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Inglês para crianças jogando comparativos Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-30"
-heroImage: "/images/quanto-custa-ingles-para-criancas-jogando-comparativos-hoje-e-onde-encontrar-mai.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "inglês para crianças"

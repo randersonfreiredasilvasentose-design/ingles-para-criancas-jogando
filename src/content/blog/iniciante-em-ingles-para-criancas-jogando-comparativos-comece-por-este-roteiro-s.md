@@ -2,7 +2,7 @@
 title: "Iniciante em Inglês para crianças jogando comparativos? Comece por Este Roteiro Simples"
 description: "Iniciante em Inglês para crianças jogando comparativos? Comece por Este Roteiro Simples"
 pubDate: "2026-12-30"
-heroImage: "/images/iniciante-em-ingles-para-criancas-jogando-comparativos-comece-por-este-roteiro-s.jpg"
+heroImage: "https://images.pexels.com/photos/16420122/pexels-photo-16420122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

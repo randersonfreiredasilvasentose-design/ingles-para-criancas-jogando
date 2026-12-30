@@ -2,7 +2,7 @@
 title: "Análise crítica: o inglês para crianças jogando problemas e soluções sob a ótica dos hardwares modernos"
 description: "Análise crítica: o inglês para crianças jogando problemas e soluções sob a ótica dos hardwares modernos"
 pubDate: "2026-12-30"
-heroImage: "/images/analise-critica-o-ingles-para-criancas-jogando-problemas-e-solucoes-sob-a-otica-.jpg"
+heroImage: "https://images.pexels.com/photos/29535660/pexels-photo-29535660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "critica"

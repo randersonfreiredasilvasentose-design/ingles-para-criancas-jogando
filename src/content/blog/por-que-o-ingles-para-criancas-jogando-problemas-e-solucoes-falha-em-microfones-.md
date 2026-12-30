@@ -2,7 +2,7 @@
 title: "Por que o inglês para crianças jogando problemas e soluções falha em microfones baratos?"
 description: "Descubra por que microfones baratos não são adequados para o inglês infantil interativo e como escolher uma opção melhor. Especialistas em educação explicam os prós e contras de cada alternativa."
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-o-ingles-para-criancas-jogando-problemas-e-solucoes-falha-em-microfones-.jpg"
+heroImage: "https://images.pexels.com/photos/7943515/pexels-photo-7943515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação infantil"
   - "microfone escola"

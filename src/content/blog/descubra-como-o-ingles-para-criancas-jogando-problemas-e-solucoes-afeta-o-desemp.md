@@ -2,7 +2,7 @@
 title: "Descubra como o inglês para crianças jogando problemas e soluções afeta o desempenho em VR"
 description: "Descubra como o inglês para crianças jogando problemas e soluções afeta o desempenho em VR"
 pubDate: "2026-12-30"
-heroImage: "/images/descubra-como-o-ingles-para-criancas-jogando-problemas-e-solucoes-afeta-o-desemp.jpg"
+heroImage: "https://images.pexels.com/photos/5303630/pexels-photo-5303630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "ensino idiomas"

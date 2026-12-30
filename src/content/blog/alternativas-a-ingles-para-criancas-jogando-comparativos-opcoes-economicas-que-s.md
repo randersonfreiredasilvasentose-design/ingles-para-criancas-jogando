@@ -2,7 +2,7 @@
 title: "Alternativas a Inglês para crianças jogando comparativos: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Inglês para crianças jogando comparativos: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-30"
-heroImage: "/images/alternativas-a-ingles-para-criancas-jogando-comparativos-opcoes-economicas-que-s.jpg"
+heroImage: "https://images.pexels.com/photos/7489080/pexels-photo-7489080.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de idiomas para crianças"
   - "métodos alternativos de ensino de inglês"

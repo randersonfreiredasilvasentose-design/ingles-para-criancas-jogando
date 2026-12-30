@@ -2,7 +2,7 @@
 title: "Erros fatais no setup de inglês para crianças jogando problemas e soluções que travam o aprendizado"
 description: "Erros fatais no setup de inglês para crianças jogando problemas e soluções que travam o aprendizado"
 pubDate: "2026-12-30"
-heroImage: "/images/erros-fatais-no-setup-de-ingles-para-criancas-jogando-problemas-e-solucoes-que-t.jpg"
+heroImage: "https://images.pexels.com/photos/32325641/pexels-photo-32325641.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino-aprendizagem"
   - "idioma-inglês-crianças"

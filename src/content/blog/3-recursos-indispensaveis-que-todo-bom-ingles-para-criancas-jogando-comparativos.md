@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom inglês para crianças jogando comparativos Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom inglês para crianças jogando comparativos Precisa Ter"
 pubDate: "2026-12-30"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-ingles-para-criancas-jogando-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem em inglês"
   - "jogos educativos"

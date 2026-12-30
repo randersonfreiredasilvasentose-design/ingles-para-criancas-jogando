@@ -2,7 +2,7 @@
 title: "Manutenção de Inglês para crianças jogando comparativos: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Inglês para crianças jogando comparativos: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-30"
-heroImage: "/images/manutencao-de-ingles-para-criancas-jogando-comparativos-cuidados-simples-que-evi.jpg"
+heroImage: "https://images.pexels.com/photos/7117349/pexels-photo-7117349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de inglês"
   - "jogos comparativos"

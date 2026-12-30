@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Inglês para crianças jogando comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Inglês para crianças jogando comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-30"
-heroImage: "/images/tudo-que-mudou-em-ingles-para-criancas-jogando-comparativos-nos-ultimos-meses-20.jpg"
+heroImage: "https://images.pexels.com/photos/7943267/pexels-photo-7943267.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos interativos"
