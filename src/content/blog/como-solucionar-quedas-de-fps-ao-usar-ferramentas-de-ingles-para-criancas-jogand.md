@@ -2,7 +2,7 @@
 title: "Como solucionar quedas de FPS ao usar ferramentas de inglês para crianças jogando problemas e soluções"
 description: "Como solucionar quedas de FPS ao usar ferramentas de inglês para crianças jogando problemas e soluções"
 pubDate: "2026-12-30"
-heroImage: "/images/como-solucionar-quedas-de-fps-ao-usar-ferramentas-de-ingles-para-criancas-jogand.jpg"
+heroImage: "https://images.pexels.com/photos/10452449/pexels-photo-10452449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "educação interativa"
   - "aprendizado infantil"

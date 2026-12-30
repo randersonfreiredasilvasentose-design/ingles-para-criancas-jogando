@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 7 Opções de Inglês para crianças jogando dúvidas frequentes Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 7 Opções de Inglês para crianças jogando dúvidas frequentes Que Valem Cada Centavo"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-de-custo-beneficio-7-opcoes-de-ingles-para-criancas-jogando-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/32218635/pexels-photo-32218635.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino infantil"
   - "inglês para crianças"

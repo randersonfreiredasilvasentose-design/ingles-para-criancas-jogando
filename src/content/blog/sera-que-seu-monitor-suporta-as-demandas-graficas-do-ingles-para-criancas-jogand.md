@@ -2,7 +2,7 @@
 title: "Será que seu monitor suporta as demandas gráficas do inglês para crianças jogando problemas e soluções?"
 description: "Será que seu monitor suporta as demandas gráficas do inglês para crianças jogando problemas e soluções?"
 pubDate: "2026-12-30"
-heroImage: "/images/sera-que-seu-monitor-suporta-as-demandas-graficas-do-ingles-para-criancas-jogand.jpg"
+heroImage: "https://images.pexels.com/photos/10643464/pexels-photo-10643464.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "monitor educacional"
   - "jogos de inglês para crianças"

@@ -2,7 +2,7 @@
 title: "Investigar falhas de áudio no inglês para crianças jogando problemas e soluções: um tutorial técnico"
 description: "Investigar falhas de áudio no inglês para crianças jogando problemas e soluções: um tutorial técnico"
 pubDate: "2026-12-30"
-heroImage: "/images/investigar-falhas-de-audio-no-ingles-para-criancas-jogando-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/33920053/pexels-photo-33920053.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "investigar"
   - "falhas"

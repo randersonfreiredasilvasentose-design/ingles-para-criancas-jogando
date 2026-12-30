@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: placas de vídeo para rodar softwares de inglês para crianças jogando problemas e soluções"
 description: "Descubra qual placa de vídeo é ideal para rodar softwares educativos interativos e gamificados destinados a crianças. Escolha o melhor custo-benefício sem sacrificar desempenho."
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-definitivo-placas-de-video-para-rodar-softwares-de-ingles-para-crian.jpg"
+heroImage: "https://images.pexels.com/photos/35569902/pexels-photo-35569902.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Placas de vídeo para jogos educativos"
   - "AMD Radeon RX 550"

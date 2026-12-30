@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para otimizar o ping em sessões de inglês para crianças jogando problemas e soluções"
 description: "Guia de sobrevivência para otimizar o ping em sessões de inglês para crianças jogando problemas e soluções"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-de-sobrevivencia-para-otimizar-o-ping-em-sessoes-de-ingles-para-criancas-jo.jpg"
+heroImage: "https://images.pexels.com/photos/8087860/pexels-photo-8087860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino online"
   - "aprendizado em casa"

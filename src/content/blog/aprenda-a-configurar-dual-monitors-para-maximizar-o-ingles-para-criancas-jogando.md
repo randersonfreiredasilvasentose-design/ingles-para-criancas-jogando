@@ -2,7 +2,7 @@
 title: "Aprenda a configurar dual monitors para maximizar o inglês para crianças jogando problemas e soluções"
 description: "Aprenda a configurar dual monitors para maximizar o inglês para crianças jogando problemas e soluções"
 pubDate: "2026-12-30"
-heroImage: "/images/aprenda-a-configurar-dual-monitors-para-maximizar-o-ingles-para-criancas-jogando.jpg"
+heroImage: "https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dual monitor"
   - "aprendizado inglês crianças"

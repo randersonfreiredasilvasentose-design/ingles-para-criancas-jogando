@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Inglês para crianças jogando dúvidas frequentes que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Inglês para crianças jogando dúvidas frequentes que Você Precisa Saber"
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-e-verdades-sobre-ingles-para-criancas-jogando-duvidas-frequentes-que-voce-.jpg"
+heroImage: "https://images.pexels.com/photos/10016886/pexels-photo-10016886.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "aprendizagem de idiomas"

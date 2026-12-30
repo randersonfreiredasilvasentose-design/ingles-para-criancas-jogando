@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Inglês para crianças jogando dúvidas frequentes Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Inglês para crianças jogando dúvidas frequentes Comum de um Profissional"
 pubDate: "2026-12-30"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-ingles-para-criancas-jogando-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/8985913/pexels-photo-8985913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem-infantil-ingles"
   - "curso-profissionalizado"

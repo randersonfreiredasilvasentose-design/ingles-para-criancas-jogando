@@ -2,7 +2,7 @@
 title: "Retrospectiva tecnológica: o impacto do inglês para crianças jogando problemas e soluções no mercado de infoprodutos"
 description: "Retrospectiva tecnológica: o impacto do inglês para crianças jogando problemas e soluções no mercado de infoprodutos"
 pubDate: "2026-12-30"
-heroImage: "/images/retrospectiva-tecnologica-o-impacto-do-ingles-para-criancas-jogando-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/8294802/pexels-photo-8294802.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "jogos educativos interativos"

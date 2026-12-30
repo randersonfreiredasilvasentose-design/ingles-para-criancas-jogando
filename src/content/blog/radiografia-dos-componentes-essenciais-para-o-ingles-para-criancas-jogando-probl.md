@@ -2,7 +2,7 @@
 title: "Radiografia dos componentes essenciais para o inglês para crianças jogando problemas e soluções perfeito"
 description: "Radiografia dos componentes essenciais para o inglês para crianças jogando problemas e soluções perfeito"
 pubDate: "2026-12-30"
-heroImage: "/images/radiografia-dos-componentes-essenciais-para-o-ingles-para-criancas-jogando-probl.jpg"
+heroImage: "https://images.pexels.com/photos/5306507/pexels-photo-5306507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de ingles"
   - "crianças aprendendo ingles"

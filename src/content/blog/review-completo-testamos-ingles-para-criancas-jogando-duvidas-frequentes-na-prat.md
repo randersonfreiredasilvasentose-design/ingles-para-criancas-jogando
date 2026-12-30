@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Inglês para crianças jogando dúvidas frequentes na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Inglês para crianças jogando dúvidas frequentes na Prática — Veja o Veredito"
 pubDate: "2026-12-30"
-heroImage: "/images/review-completo-testamos-ingles-para-criancas-jogando-duvidas-frequentes-na-prat.jpg"
+heroImage: "https://images.pexels.com/photos/27738382/pexels-photo-27738382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado infantil"
   - "inglês para crianças"

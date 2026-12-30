@@ -2,7 +2,7 @@
 title: "Mitos desvendados sobre o inglês para crianças jogando problemas e soluções e o uso de teclados mecânicos"
 description: "Mitos desvendados sobre o inglês para crianças jogando problemas e soluções e o uso de teclados mecânicos"
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-desvendados-sobre-o-ingles-para-criancas-jogando-problemas-e-solucoes-e-o-.jpg"
+heroImage: "https://images.pexels.com/photos/7915211/pexels-photo-7915211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos"

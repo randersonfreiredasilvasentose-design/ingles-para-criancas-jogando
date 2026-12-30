@@ -2,7 +2,7 @@
 title: "A evolução dos hardwares dedicados ao inglês para crianças jogando problemas e soluções"
 description: "A evolução dos hardwares dedicados ao inglês para crianças jogando problemas e soluções"
 pubDate: "2026-12-30"
-heroImage: "/images/a-evolucao-dos-hardwares-dedicados-ao-ingles-para-criancas-jogando-problemas-e-s.jpg"
+heroImage: "https://images.pexels.com/photos/6956663/pexels-photo-6956663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado infantil"
   - "inglês para crianças"

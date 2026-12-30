@@ -2,7 +2,7 @@
 title: "Desbloqueando taxas de atualização altas para inglês para crianças jogando problemas e soluções sem lag"
 description: "Desbloqueando taxas de atualização altas para inglês para crianças jogando problemas e soluções sem lag"
 pubDate: "2026-12-30"
-heroImage: "/images/desbloqueando-taxas-de-atualizacao-altas-para-ingles-para-criancas-jogando-probl.jpg"
+heroImage: "https://images.pexels.com/photos/32647780/pexels-photo-32647780.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender ingles crianças brasileiras"
   - "plataformas ensino online idiomas"

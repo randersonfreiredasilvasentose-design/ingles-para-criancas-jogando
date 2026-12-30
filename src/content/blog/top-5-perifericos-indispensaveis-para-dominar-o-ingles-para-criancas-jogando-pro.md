@@ -2,7 +2,7 @@
 title: "Top 5 periféricos indispensáveis para dominar o inglês para crianças jogando problemas e soluções"
 description: "Top 5 periféricos indispensáveis para dominar o inglês para crianças jogando problemas e soluções"
 pubDate: "2026-12-30"
-heroImage: "/images/top-5-perifericos-indispensaveis-para-dominar-o-ingles-para-criancas-jogando-pro.jpg"
+heroImage: "https://images.pexels.com/photos/7269701/pexels-photo-7269701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado do inglês"
   - "crianças"

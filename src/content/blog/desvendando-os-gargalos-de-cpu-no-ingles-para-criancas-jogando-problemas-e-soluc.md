@@ -2,7 +2,7 @@
 title: "Desvendando os gargalos de CPU no inglês para crianças jogando problemas e soluções interativas"
 description: "Desvendando os gargalos de CPU no inglês para crianças jogando problemas e soluções interativas"
 pubDate: "2026-12-30"
-heroImage: "/images/desvendando-os-gargalos-de-cpu-no-ingles-para-criancas-jogando-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/4705619/pexels-photo-4705619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês"
   - "crianças"

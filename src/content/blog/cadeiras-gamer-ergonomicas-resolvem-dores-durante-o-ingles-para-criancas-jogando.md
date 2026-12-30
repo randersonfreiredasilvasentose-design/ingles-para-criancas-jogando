@@ -2,7 +2,7 @@
 title: "Cadeiras gamer ergonômicas resolvem dores durante o inglês para crianças jogando problemas e soluções?"
 description: "Descubra se cadeiras gamer ergonômicas podem resolver problemas de saúde causados pelo sedentarismo durante os estudos e jogos online das crianças. Conheça as melhores opções do mercado."
 pubDate: "2026-12-30"
-heroImage: "/images/cadeiras-gamer-ergonomicas-resolvem-dores-durante-o-ingles-para-criancas-jogando.jpg"
+heroImage: "https://images.pexels.com/photos/13081435/pexels-photo-13081435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras gamer"
   - "saúde infantil"

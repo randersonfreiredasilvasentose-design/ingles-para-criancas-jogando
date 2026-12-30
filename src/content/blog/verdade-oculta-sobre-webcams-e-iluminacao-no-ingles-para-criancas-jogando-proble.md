@@ -2,7 +2,7 @@
 title: "Verdade oculta sobre webcams e iluminação no inglês para crianças jogando problemas e soluções"
 description: "Descubra os segredos por trás das webcams e iluminação para aulas de inglês online com crianças. Conheça problemas e soluções que vão melhorar sua experiência."
 pubDate: "2026-12-30"
-heroImage: "/images/verdade-oculta-sobre-webcams-e-iluminacao-no-ingles-para-criancas-jogando-proble.jpg"
+heroImage: "https://images.pexels.com/photos/5303584/pexels-photo-5303584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "webcam para ensino online"
   - "iluminação em videoaulas"
