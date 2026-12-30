@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Inglês para crianças jogando: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Inglês para crianças jogando: Primeiros Ajustes"
 pubDate: "2026-12-30"
-heroImage: "/images/o-que-fazer-depois-de-comprar-ingles-para-criancas-jogando-primeiros-ajustes.jpg"
+heroImage: "https://images.pexels.com/photos/3985012/pexels-photo-3985012.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos educativos crianças"

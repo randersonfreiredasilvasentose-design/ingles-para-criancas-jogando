@@ -2,7 +2,7 @@
 title: "Desafio de 7 dias aplicando inglês para crianças jogando melhores marcas em casa"
 description: "Desafio de 7 dias aplicando inglês para crianças jogando melhores marcas em casa"
 pubDate: "2026-12-30"
-heroImage: "/images/desafio-de-7-dias-aplicando-ingles-para-criancas-jogando-melhores-marcas-em-casa.jpg"
+heroImage: "https://images.pexels.com/photos/6157563/pexels-photo-6157563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender inglês"
   - "jogos educativos crianças"

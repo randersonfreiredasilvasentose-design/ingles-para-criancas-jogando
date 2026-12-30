@@ -2,7 +2,7 @@
 title: "Como identificar fraudes e golpes envolvendo inglês para crianças jogando melhores marcas"
 description: "Como identificar fraudes e golpes envolvendo inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/como-identificar-fraudes-e-golpes-envolvendo-ingles-para-criancas-jogando-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/19856564/pexels-photo-19856564.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "identificar"

@@ -2,7 +2,7 @@
 title: "Manutenção de Inglês para crianças jogando: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Inglês para crianças jogando: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-30"
-heroImage: "/images/manutencao-de-ingles-para-criancas-jogando-cuidados-simples-que-evitam-prejuizo.jpg"
+heroImage: "https://images.pexels.com/photos/7220933/pexels-photo-7220933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção da língua inglesa para crianças"
   - "jogos educativos em inglês"

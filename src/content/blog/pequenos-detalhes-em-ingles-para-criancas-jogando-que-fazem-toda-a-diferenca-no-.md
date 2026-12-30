@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Inglês para crianças jogando Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Inglês para crianças jogando Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-30"
-heroImage: "/images/pequenos-detalhes-em-ingles-para-criancas-jogando-que-fazem-toda-a-diferenca-no-.jpg"
+heroImage: "https://images.pexels.com/photos/29202645/pexels-photo-29202645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos para crianças"
   - "ensino de idiomas através do brinquedo"

@@ -2,7 +2,7 @@
 title: "Por dentro dos bastidores: como funciona o inglês para crianças jogando melhores marcas"
 description: "Por dentro dos bastidores: como funciona o inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/por-dentro-dos-bastidores-como-funciona-o-ingles-para-criancas-jogando-melhores-.jpg"
+heroImage: "https://images.pexels.com/photos/14972592/pexels-photo-14972592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "jogos pedagógicos"

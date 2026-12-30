@@ -2,7 +2,7 @@
 title: "Vantagens ocultas de integrar inglês para crianças jogando melhores marcas nos jogos favoritos"
 description: "Descubra como integrar o aprendizado do inglês na rotina das crianças através dos jogos favoritos delas. Conheça as melhores marcas e veja os benefícios reais deste método de ensino."
 pubDate: "2026-12-30"
-heroImage: "/images/vantagens-ocultas-de-integrar-ingles-para-criancas-jogando-melhores-marcas-nos-j.jpg"
+heroImage: "https://images.pexels.com/photos/8087869/pexels-photo-8087869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos"
   - "aprender inglês crianças"

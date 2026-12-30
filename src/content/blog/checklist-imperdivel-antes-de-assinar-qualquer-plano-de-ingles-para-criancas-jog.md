@@ -2,7 +2,7 @@
 title: "Checklist imperdível antes de assinar qualquer plano de inglês para crianças jogando melhores marcas"
 description: "Checklist imperdível antes de assinar qualquer plano de inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-imperdivel-antes-de-assinar-qualquer-plano-de-ingles-para-criancas-jog.jpg"
+heroImage: "https://images.pexels.com/photos/8954861/pexels-photo-8954861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de idiomas"
   - "crianças"

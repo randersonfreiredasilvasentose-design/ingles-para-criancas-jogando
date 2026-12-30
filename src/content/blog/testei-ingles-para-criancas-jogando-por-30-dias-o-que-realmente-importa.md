@@ -2,7 +2,7 @@
 title: "Testei Inglês para crianças jogando por 30 Dias: O Que Realmente Importa"
 description: "Testei Inglês para crianças jogando por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-30"
-heroImage: "/images/testei-ingles-para-criancas-jogando-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/8087865/pexels-photo-8087865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender inglês"
   - "educação infantil"

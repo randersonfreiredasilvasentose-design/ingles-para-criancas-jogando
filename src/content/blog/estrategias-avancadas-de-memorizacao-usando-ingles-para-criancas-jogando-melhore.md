@@ -2,7 +2,7 @@
 title: "Estratégias avançadas de memorização usando inglês para crianças jogando melhores marcas"
 description: "Descubra como usar jogos em inglês para melhorar a memória e o aprendizado de crianças. Compare as melhores marcas do mercado e tire suas dúvidas com nossa FAQ especializada."
 pubDate: "2026-12-30"
-heroImage: "/images/estrategias-avancadas-de-memorizacao-usando-ingles-para-criancas-jogando-melhore.jpg"
+heroImage: "https://images.pexels.com/photos/8087860/pexels-photo-8087860.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos"
   - "aprendizagem de idiomas"

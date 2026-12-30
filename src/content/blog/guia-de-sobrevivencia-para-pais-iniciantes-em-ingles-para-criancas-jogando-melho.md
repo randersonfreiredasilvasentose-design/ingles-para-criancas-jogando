@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para pais iniciantes em inglês para crianças jogando melhores marcas"
 description: "Guia de sobrevivência para pais iniciantes em inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/guia-de-sobrevivencia-para-pais-iniciantes-em-ingles-para-criancas-jogando-melho.jpg"
+heroImage: "https://images.pexels.com/photos/17752013/pexels-photo-17752013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos de aprendizagem em inglês"

@@ -2,7 +2,7 @@
 title: "O impacto real do inglês para crianças jogando melhores marcas no desenvolvimento cognitivo"
 description: "O impacto real do inglês para crianças jogando melhores marcas no desenvolvimento cognitivo"
 pubDate: "2026-12-30"
-heroImage: "/images/o-impacto-real-do-ingles-para-criancas-jogando-melhores-marcas-no-desenvolviment.jpg"
+heroImage: "https://images.pexels.com/photos/32747054/pexels-photo-32747054.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem do idioma"
   - "educação infantil"

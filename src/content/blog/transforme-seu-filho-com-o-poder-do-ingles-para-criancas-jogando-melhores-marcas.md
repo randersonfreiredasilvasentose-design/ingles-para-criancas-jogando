@@ -2,7 +2,7 @@
 title: "Transforme seu filho com o poder do inglês para crianças jogando melhores marcas"
 description: "Transforme seu filho com o poder do inglês para crianças jogando melhores marcas"
 pubDate: "2026-12-30"
-heroImage: "/images/transforme-seu-filho-com-o-poder-do-ingles-para-criancas-jogando-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/7156138/pexels-photo-7156138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "jogos educativos"

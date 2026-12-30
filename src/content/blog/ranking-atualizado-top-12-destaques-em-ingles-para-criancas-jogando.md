@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 12 Destaques em Inglês para crianças jogando"
 description: "Ranking Atualizado: Top 12 Destaques em Inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/ranking-atualizado-top-12-destaques-em-ingles-para-criancas-jogando.jpg"
+heroImage: "https://images.pexels.com/photos/20387244/pexels-photo-20387244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "jogos educativos crianças"
   - "aprender inglês com games"
