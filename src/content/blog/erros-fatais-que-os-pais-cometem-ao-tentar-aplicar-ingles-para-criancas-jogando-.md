@@ -2,7 +2,7 @@
 title: "Erros fatais que os pais cometem ao tentar aplicar inglês para crianças jogando em casa"
 description: "Erros fatais que os pais cometem ao tentar aplicar inglês para crianças jogando em casa"
 pubDate: "2026-12-30"
-heroImage: "/images/erros-fatais-que-os-pais-cometem-ao-tentar-aplicar-ingles-para-criancas-jogando-.jpg"
+heroImage: "https://images.pexels.com/photos/7220918/pexels-photo-7220918.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ensino de Inglês"
   - "Educação Infantil"

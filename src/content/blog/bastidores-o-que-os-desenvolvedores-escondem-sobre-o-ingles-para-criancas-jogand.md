@@ -2,7 +2,7 @@
 title: "Bastidores: o que os desenvolvedores escondem sobre o inglês para crianças jogando"
 description: "Bastidores: o que os desenvolvedores escondem sobre o inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/bastidores-o-que-os-desenvolvedores-escondem-sobre-o-ingles-para-criancas-jogand.jpg"
+heroImage: "https://images.pexels.com/photos/7105545/pexels-photo-7105545.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de idiomas para crianças"
   - "jogos educacionais infantis"

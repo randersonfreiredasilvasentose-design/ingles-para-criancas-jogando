@@ -2,7 +2,7 @@
 title: "Checklist de otimização de áudio para crianças que praticam inglês para crianças jogando"
 description: "Checklist de otimização de áudio para crianças que praticam inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/checklist-de-otimizacao-de-audio-para-criancas-que-praticam-ingles-para-criancas.jpg"
+heroImage: "https://images.pexels.com/photos/32747048/pexels-photo-32747048.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "inglês interativo"

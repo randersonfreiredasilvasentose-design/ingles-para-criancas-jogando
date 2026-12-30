@@ -2,7 +2,7 @@
 title: "Custo-benefício: vale a pena gastar com acessórios para o inglês para crianças jogando?"
 description: "Custo-benefício: vale a pena gastar com acessórios para o inglês para crianças jogando?"
 pubDate: "2026-12-30"
-heroImage: "/images/custo-beneficio-vale-a-pena-gastar-com-acessorios-para-o-ingles-para-criancas-jo.jpg"
+heroImage: "https://images.pexels.com/photos/32737902/pexels-photo-32737902.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês infantil"
   - "aprendizado interativo"

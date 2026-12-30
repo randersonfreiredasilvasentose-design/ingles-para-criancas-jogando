@@ -2,7 +2,7 @@
 title: "Segredos de otimização de rede para evitar travamentos durante o inglês para crianças jogando"
 description: "Descubra como otimizar sua rede para garantir um aprendizado eficiente e sem interrupções durante aulas de inglês online para crianças. Saiba tudo sobre os melhores equipamentos e práticas que evitam travamentos."
 pubDate: "2026-12-30"
-heroImage: "/images/segredos-de-otimizacao-de-rede-para-evitar-travamentos-durante-o-ingles-para-cri.jpg"
+heroImage: "https://images.pexels.com/photos/11795118/pexels-photo-11795118.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "otimização rede"
   - "travamentos aula online"

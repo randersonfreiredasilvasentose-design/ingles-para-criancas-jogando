@@ -2,7 +2,7 @@
 title: "Por que o inglês para crianças jogando supera métodos tradicionais de cursinhos"
 description: "Por que o inglês para crianças jogando supera métodos tradicionais de cursinhos"
 pubDate: "2026-12-30"
-heroImage: "/images/por-que-o-ingles-para-criancas-jogando-supera-metodos-tradicionais-de-cursinhos.jpg"
+heroImage: "https://images.pexels.com/photos/5275451/pexels-photo-5275451.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprender inglês crianças"
   - "métodos eficazes ensino idiomas"

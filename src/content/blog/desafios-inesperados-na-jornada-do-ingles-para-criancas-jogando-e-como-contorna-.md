@@ -2,7 +2,7 @@
 title: "Desafios inesperados na jornada do inglês para crianças jogando e como contorná-los"
 description: "Desafios inesperados na jornada do inglês para crianças jogando e como contorná-los"
 pubDate: "2026-12-30"
-heroImage: "/images/desafios-inesperados-na-jornada-do-ingles-para-criancas-jogando-e-como-contorna-.jpg"
+heroImage: "https://images.pexels.com/photos/4691564/pexels-photo-4691564.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "educação em casa"

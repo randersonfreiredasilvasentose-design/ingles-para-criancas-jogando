@@ -2,7 +2,7 @@
 title: "Como escolher a assinatura de jogos perfeita para impulsionar o inglês para crianças jogando"
 description: "Como escolher a assinatura de jogos perfeita para impulsionar o inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/como-escolher-a-assinatura-de-jogos-perfeita-para-impulsionar-o-ingles-para-cria.jpg"
+heroImage: "https://images.pexels.com/photos/32793880/pexels-photo-32793880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem infantil"
   - "educação em casa"

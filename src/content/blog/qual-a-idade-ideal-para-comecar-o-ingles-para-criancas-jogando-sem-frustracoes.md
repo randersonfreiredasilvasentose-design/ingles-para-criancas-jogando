@@ -2,7 +2,7 @@
 title: "Qual a idade ideal para começar o inglês para crianças jogando sem frustrações?"
 description: "Qual a idade ideal para começar o inglês para crianças jogando sem frustrações?"
 pubDate: "2026-12-30"
-heroImage: "/images/qual-a-idade-ideal-para-comecar-o-ingles-para-criancas-jogando-sem-frustracoes.jpg"
+heroImage: "https://images.pexels.com/photos/7046707/pexels-photo-7046707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês crianças"
   - "aprendizagem interativa"

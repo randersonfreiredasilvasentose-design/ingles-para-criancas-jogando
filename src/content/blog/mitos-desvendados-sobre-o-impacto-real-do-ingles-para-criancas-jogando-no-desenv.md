@@ -2,7 +2,7 @@
 title: "Mitos desvendados sobre o impacto real do inglês para crianças jogando no desenvolvimento"
 description: "Desvende os mitos sobre o impacto real do inglês para crianças através de jogos educativos e saiba como escolher a melhor opção."
 pubDate: "2026-12-30"
-heroImage: "/images/mitos-desvendados-sobre-o-impacto-real-do-ingles-para-criancas-jogando-no-desenv.jpg"
+heroImage: "https://images.pexels.com/photos/18990772/pexels-photo-18990772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado de inglês para crianças"
   - "jogos educativos em inglês"

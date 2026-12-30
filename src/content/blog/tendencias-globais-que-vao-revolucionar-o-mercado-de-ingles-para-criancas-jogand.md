@@ -2,7 +2,7 @@
 title: "Tendências globais que vão revolucionar o mercado de inglês para crianças jogando este ano"
 description: "Tendências globais que vão revolucionar o mercado de inglês para crianças jogando este ano"
 pubDate: "2026-12-30"
-heroImage: "/images/tendencias-globais-que-vao-revolucionar-o-mercado-de-ingles-para-criancas-jogand.jpg"
+heroImage: "https://images.pexels.com/photos/12944620/pexels-photo-12944620.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ensino de inglês para crianças"
   - "gamificação educacional"

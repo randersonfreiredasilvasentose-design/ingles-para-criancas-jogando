@@ -2,7 +2,7 @@
 title: "Será que o inglês para crianças jogando funciona para perfis hiperativos? Descubra aqui"
 description: "Saiba se os métodos de aprendizado lúdico em inglês são eficientes para crianças com perfil hiperativo. Dicas práticas e uma análise detalhada."
 pubDate: "2026-12-30"
-heroImage: "/images/sera-que-o-ingles-para-criancas-jogando-funciona-para-perfis-hiperativos-descubr.jpg"
+heroImage: "https://images.pexels.com/photos/8205369/pexels-photo-8205369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "inglês para crianças"
   - "gamificação na educação"

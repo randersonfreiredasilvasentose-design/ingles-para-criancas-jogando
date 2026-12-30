@@ -2,7 +2,7 @@
 title: "Análise completa: quais os melhores hardwares para otimizar o inglês para crianças jogando"
 description: "Análise completa: quais os melhores hardwares para otimizar o inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/analise-completa-quais-os-melhores-hardwares-para-otimizar-o-ingles-para-crianca.jpg"
+heroImage: "https://images.pexels.com/photos/7742816/pexels-photo-7742816.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizagem de idiomas"
   - "educação infantil"

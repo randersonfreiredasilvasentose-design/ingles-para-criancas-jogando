@@ -2,7 +2,7 @@
 title: "Investir em periféricos caros melhora os resultados do inglês para crianças jogando? A verdade revelada"
 description: "Investir em periféricos caros melhora os resultados do inglês para crianças jogando? A verdade revelada"
 pubDate: "2026-12-30"
-heroImage: "/images/investir-em-perifericos-caros-melhora-os-resultados-do-ingles-para-criancas-joga.jpg"
+heroImage: "https://images.pexels.com/photos/7858742/pexels-photo-7858742.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aprendizado idiomas crianças"
   - "jogos educativos"

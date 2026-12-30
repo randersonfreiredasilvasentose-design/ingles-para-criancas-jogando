@@ -2,7 +2,7 @@
 title: "Passo a passo para configurar headsets imersivos voltados ao inglês para crianças jogando"
 description: "Passo a passo para configurar headsets imersivos voltados ao inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/passo-a-passo-para-configurar-headsets-imersivos-voltados-ao-ingles-para-crianca.jpg"
+heroImage: "https://images.pexels.com/photos/7047234/pexels-photo-7047234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "headset imersivo"
   - "aprendizado de idiomas"

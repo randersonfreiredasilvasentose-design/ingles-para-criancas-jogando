@@ -2,7 +2,7 @@
 title: "Estratégias avançadas de setup gamer para maximizar a retenção no inglês para crianças jogando"
 description: "Estratégias avançadas de setup gamer para maximizar a retenção no inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/estrategias-avancadas-de-setup-gamer-para-maximizar-a-retencao-no-ingles-para-cr.jpg"
+heroImage: "https://images.pexels.com/photos/9072252/pexels-photo-9072252.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "setup gamer"
   - "inglês para crianças"

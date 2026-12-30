@@ -2,7 +2,7 @@
 title: "Ferramentas secretas de monitoramento para acompanhar o inglês para crianças jogando"
 description: "Ferramentas secretas de monitoramento para acompanhar o inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/ferramentas-secretas-de-monitoramento-para-acompanhar-o-ingles-para-criancas-jog.jpg"
+heroImage: "https://images.pexels.com/photos/5665500/pexels-photo-5665500.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ferramentas"
   - "secretas"

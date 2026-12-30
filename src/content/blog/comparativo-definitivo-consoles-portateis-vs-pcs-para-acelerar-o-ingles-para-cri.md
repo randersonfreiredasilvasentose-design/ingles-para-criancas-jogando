@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: consoles portáteis vs. PCs para acelerar o inglês para crianças jogando"
 description: "Comparativo definitivo: consoles portáteis vs. PCs para acelerar o inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/comparativo-definitivo-consoles-portateis-vs-pcs-para-acelerar-o-ingles-para-cri.jpg"
+heroImage: "https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "consoles portáteis"
   - "PCs"

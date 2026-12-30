@@ -2,7 +2,7 @@
 title: "Descubra como o inglês para crianças jogando transforma o tempo de tela em aprendizado real"
 description: "Descubra como o inglês para crianças jogando transforma o tempo de tela em aprendizado real"
 pubDate: "2026-12-30"
-heroImage: "/images/descubra-como-o-ingles-para-criancas-jogando-transforma-o-tempo-de-tela-em-apren.jpg"
+heroImage: "https://images.pexels.com/photos/3874183/pexels-photo-3874183.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "descubra"
   - "como"

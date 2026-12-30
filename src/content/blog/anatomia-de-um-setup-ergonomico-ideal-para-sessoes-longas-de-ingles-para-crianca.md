@@ -2,7 +2,7 @@
 title: "Anatomia de um setup ergonômico ideal para sessões longas de inglês para crianças jogando"
 description: "Anatomia de um setup ergonômico ideal para sessões longas de inglês para crianças jogando"
 pubDate: "2026-12-30"
-heroImage: "/images/anatomia-de-um-setup-ergonomico-ideal-para-sessoes-longas-de-ingles-para-crianca.jpg"
+heroImage: "https://images.pexels.com/photos/18966472/pexels-photo-18966472.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "setup ergonômico"
   - "crianças jogando"
